@@ -1,0 +1,888 @@
+{"lsn": 1, "type": "begin", "tx": 1}
+{"lsn": 2, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "0", "before": null, "after": [1, 0, 1, "cust1", "north"]}
+{"lsn": 3, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "1", "before": null, "after": [1, 0, 2, "cust2", "east"]}
+{"lsn": 4, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "2", "before": null, "after": [1, 0, 3, "cust3", "north"]}
+{"lsn": 5, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "3", "before": null, "after": [1, 0, 4, "cust4", "south"]}
+{"lsn": 6, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "4", "before": null, "after": [1, 0, 5, "cust5", "north"]}
+{"lsn": 7, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "5", "before": null, "after": [1, 0, 6, "cust6", "south"]}
+{"lsn": 8, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "6", "before": null, "after": [1, 0, 7, "cust7", "south"]}
+{"lsn": 9, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "7", "before": null, "after": [1, 0, 8, "cust8", "south"]}
+{"lsn": 10, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "8", "before": null, "after": [1, 0, 9, "cust9", "east"]}
+{"lsn": 11, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "9", "before": null, "after": [1, 0, 10, "cust10", "south"]}
+{"lsn": 12, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "10", "before": null, "after": [1, 0, 11, "cust11", "north"]}
+{"lsn": 13, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "11", "before": null, "after": [1, 0, 12, "cust12", "north"]}
+{"lsn": 14, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "12", "before": null, "after": [1, 0, 13, "cust13", "south"]}
+{"lsn": 15, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "13", "before": null, "after": [1, 0, 14, "cust14", "north"]}
+{"lsn": 16, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "14", "before": null, "after": [1, 0, 15, "cust15", "south"]}
+{"lsn": 17, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "15", "before": null, "after": [1, 0, 16, "cust16", "south"]}
+{"lsn": 18, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "16", "before": null, "after": [1, 0, 17, "cust17", "east"]}
+{"lsn": 19, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "17", "before": null, "after": [1, 0, 18, "cust18", "north"]}
+{"lsn": 20, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "18", "before": null, "after": [1, 0, 19, "cust19", "east"]}
+{"lsn": 21, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "19", "before": null, "after": [1, 0, 20, "cust20", "south"]}
+{"lsn": 22, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "20", "before": null, "after": [1, 0, 21, "cust21", "south"]}
+{"lsn": 23, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "21", "before": null, "after": [1, 0, 22, "cust22", "east"]}
+{"lsn": 24, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "22", "before": null, "after": [1, 0, 23, "cust23", "north"]}
+{"lsn": 25, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "23", "before": null, "after": [1, 0, 24, "cust24", "east"]}
+{"lsn": 26, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "24", "before": null, "after": [1, 0, 25, "cust25", "north"]}
+{"lsn": 27, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "25", "before": null, "after": [1, 0, 26, "cust26", "south"]}
+{"lsn": 28, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "26", "before": null, "after": [1, 0, 27, "cust27", "north"]}
+{"lsn": 29, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "27", "before": null, "after": [1, 0, 28, "cust28", "north"]}
+{"lsn": 30, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "28", "before": null, "after": [1, 0, 29, "cust29", "north"]}
+{"lsn": 31, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "29", "before": null, "after": [1, 0, 30, "cust30", "east"]}
+{"lsn": 32, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "30", "before": null, "after": [1, 0, 31, "cust31", "east"]}
+{"lsn": 33, "type": "update", "tx": 1, "seg": "customers.row", "page": 0, "slot": "31", "before": null, "after": [1, 0, 32, "cust32", "north"]}
+{"lsn": 34, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "0", "before": null, "after": [1, 0, 33, "cust33", "south"]}
+{"lsn": 35, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "1", "before": null, "after": [1, 0, 34, "cust34", "east"]}
+{"lsn": 36, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "2", "before": null, "after": [1, 0, 35, "cust35", "north"]}
+{"lsn": 37, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "3", "before": null, "after": [1, 0, 36, "cust36", "south"]}
+{"lsn": 38, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "4", "before": null, "after": [1, 0, 37, "cust37", "east"]}
+{"lsn": 39, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "5", "before": null, "after": [1, 0, 38, "cust38", "north"]}
+{"lsn": 40, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "6", "before": null, "after": [1, 0, 39, "cust39", "east"]}
+{"lsn": 41, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "7", "before": null, "after": [1, 0, 40, "cust40", "north"]}
+{"lsn": 42, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "8", "before": null, "after": [1, 0, 41, "cust41", "south"]}
+{"lsn": 43, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "9", "before": null, "after": [1, 0, 42, "cust42", "south"]}
+{"lsn": 44, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "10", "before": null, "after": [1, 0, 43, "cust43", "east"]}
+{"lsn": 45, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "11", "before": null, "after": [1, 0, 44, "cust44", "north"]}
+{"lsn": 46, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "12", "before": null, "after": [1, 0, 45, "cust45", "south"]}
+{"lsn": 47, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "13", "before": null, "after": [1, 0, 46, "cust46", "north"]}
+{"lsn": 48, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "14", "before": null, "after": [1, 0, 47, "cust47", "east"]}
+{"lsn": 49, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "15", "before": null, "after": [1, 0, 48, "cust48", "north"]}
+{"lsn": 50, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "16", "before": null, "after": [1, 0, 49, "cust49", "south"]}
+{"lsn": 51, "type": "update", "tx": 1, "seg": "customers.row", "page": 1, "slot": "17", "before": null, "after": [1, 0, 50, "cust50", "south"]}
+{"lsn": 52, "type": "commit", "tx": 1}
+{"lsn": 53, "type": "begin", "tx": 2}
+{"lsn": 54, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "0", "before": null, "after": [2, 0, 1, "product1", "phones", 211.01, 40, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]]}
+{"lsn": 55, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "1", "before": null, "after": [2, 0, 2, "product2", "home", 256.32, 47, [0.1898, 0.2842, 0.9735, 0.4994, 0.9409, 0.3934, 0.8533, 0.4802]]}
+{"lsn": 56, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "2", "before": null, "after": [2, 0, 3, "product3", "home", 210.09, 16, [0.3671, 0.8827, 0.7758, 0.7382, 0.0865, 0.6638, 0.1079, 0.1637]]}
+{"lsn": 57, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "3", "before": null, "after": [2, 0, 4, "product4", "home", 188.41, 6, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]]}
+{"lsn": 58, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "4", "before": null, "after": [2, 0, 5, "product5", "phones", 386.41, 39, [0.9201, 0.5483, 0.4045, 0.3438, 0.8475, 0.3533, 0.9098, 0.6592]]}
+{"lsn": 59, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "5", "before": null, "after": [2, 0, 6, "product6", "phones", 194.93, 37, [0.8091, 0.5187, 0.5614, 0.4261, 0.0561, 0.87, 0.57, 0.1998]]}
+{"lsn": 60, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "6", "before": null, "after": [2, 0, 7, "product7", "home", 245.04, 27, [0.4144, 0.0016, 0.5401, 0.7864, 0.3311, 0.5999, 0.8046, 0.6354]]}
+{"lsn": 61, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "7", "before": null, "after": [2, 0, 8, "product8", "laptops", 431.2, 40, [0.7971, 0.8164, 0.2553, 0.8417, 0.6731, 0.0832, 0.0167, 0.0146]]}
+{"lsn": 62, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "8", "before": null, "after": [2, 0, 9, "product9", "audio", 128.53, 12, [0.7973, 0.1846, 0.2903, 0.1675, 0.2552, 0.952, 0.6567, 0.6482]]}
+{"lsn": 63, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "9", "before": null, "after": [2, 0, 10, "product10", "audio", 230.08, 25, [0.4965, 0.1142, 0.312, 0.3433, 0.7962, 0.2584, 0.2535, 0.7302]]}
+{"lsn": 64, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "10", "before": null, "after": [2, 0, 11, "product11", "laptops", 482.95, 32, [0.817, 0.0208, 0.0179, 0.1465, 0.7188, 0.1602, 0.7046, 0.6782]]}
+{"lsn": 65, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "11", "before": null, "after": [2, 0, 12, "product12", "laptops", 488.6, 45, [0.7978, 0.5166, 0.2232, 0.6485, 0.3949, 0.5758, 0.3212, 0.6309]]}
+{"lsn": 66, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "12", "before": null, "after": [2, 0, 13, "product13", "phones", 370.04, 13, [0.9679, 0.8755, 0.3064, 0.8585, 0.3104, 0.9393, 0.7438, 0.4162]]}
+{"lsn": 67, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "13", "before": null, "after": [2, 0, 14, "product14", "audio", 69.54, 40, [0.8787, 0.0379, 0.8194, 0.9622, 0.5703, 0.1715, 0.8678, 0.9738]]}
+{"lsn": 68, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "14", "before": null, "after": [2, 0, 15, "product15", "phones", 192.09, 27, [0.099, 0.5734, 0.8966, 0.5914, 0.4924, 0.938, 0.3901, 0.5041]]}
+{"lsn": 69, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "15", "before": null, "after": [2, 0, 16, "product16", "phones", 166.05, 30, [0.8997, 0.0181, 0.2009, 0.3277, 0.987, 0.7827, 0.3391, 0.213]]}
+{"lsn": 70, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "16", "before": null, "after": [2, 0, 17, "product17", "phones", 419.66, 40, [0.3438, 0.8824, 0.6871, 0.4845, 0.9855, 0.2346, 0.7255, 0.0847]]}
+{"lsn": 71, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "17", "before": null, "after": [2, 0, 18, "product18", "laptops", 87.44, 39, [0.213, 0.7591, 0.6002, 0.8411, 0.3681, 0.3403, 0.2912, 0.8674]]}
+{"lsn": 72, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "18", "before": null, "after": [2, 0, 19, "product19", "home", 72.0, 40, [0.7703, 0.3207, 0.4066, 0.3802, 0.9912, 0.1473, 0.125, 0.1147]]}
+{"lsn": 73, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "19", "before": null, "after": [2, 0, 20, "product20", "home", 42.94, 40, [0.2237, 0.0817, 0.2667, 0.8908, 0.5644, 0.9251, 0.4578, 0.2772]]}
+{"lsn": 74, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "20", "before": null, "after": [2, 0, 21, "product21", "phones", 414.75, 5, [0.6137, 0.0145, 0.4135, 0.8261, 0.7899, 0.1879, 0.7855, 0.5868]]}
+{"lsn": 75, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "21", "before": null, "after": [2, 0, 22, "product22", "laptops", 62.2, 15, [0.6809, 0.1589, 0.845, 0.4351, 0.9647, 0.8065, 0.5429, 0.8184]]}
+{"lsn": 76, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "22", "before": null, "after": [2, 0, 23, "product23", "audio", 357.25, 25, [0.1001, 0.6521, 0.0396, 0.0105, 0.9826, 0.2955, 0.5966, 0.4498]]}
+{"lsn": 77, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "23", "before": null, "after": [2, 0, 24, "product24", "audio", 202.28, 9, [0.9134, 0.9698, 0.9698, 0.1114, 0.2152, 0.6178, 0.98, 0.5429]]}
+{"lsn": 78, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "24", "before": null, "after": [2, 0, 25, "product25", "home", 332.61, 21, [0.1832, 0.2078, 0.1992, 0.3605, 0.82, 0.0894, 0.7533, 0.0905]]}
+{"lsn": 79, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "25", "before": null, "after": [2, 0, 26, "product26", "audio", 470.66, 29, [0.9666, 0.0411, 0.1868, 0.7927, 0.579, 0.9214, 0.2458, 0.1009]]}
+{"lsn": 80, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "26", "before": null, "after": [2, 0, 27, "product27", "phones", 126.32, 6, [0.8083, 0.4018, 0.2681, 0.8676, 0.7292, 0.0215, 0.0099, 0.7507]]}
+{"lsn": 81, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "27", "before": null, "after": [2, 0, 28, "product28", "audio", 249.16, 14, [0.1009, 0.7777, 0.3281, 0.5093, 0.6652, 0.1796, 0.1496, 0.1415]]}
+{"lsn": 82, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "28", "before": null, "after": [2, 0, 29, "product29", "audio", 156.28, 50, [0.5144, 0.9194, 0.2935, 0.8938, 0.1417, 0.9105, 0.0318, 0.3161]]}
+{"lsn": 83, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "29", "before": null, "after": [2, 0, 30, "product30", "laptops", 93.19, 32, [0.5375, 0.0486, 0.8621, 0.2473, 0.7778, 0.6821, 0.4467, 0.4302]]}
+{"lsn": 84, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "30", "before": null, "after": [2, 0, 31, "product31", "audio", 272.98, 39, [0.4533, 0.3957, 0.3387, 0.258, 0.0244, 0.6464, 0.4167, 0.5706]]}
+{"lsn": 85, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "31", "before": null, "after": [2, 0, 32, "product32", "phones", 347.39, 42, [0.1383, 0.1251, 0.2591, 0.8289, 0.3978, 0.4011, 0.6124, 0.2335]]}
+{"lsn": 86, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "0", "before": null, "after": [2, 0, 33, "product33", "phones", 92.9, 25, [0.5009, 0.6488, 0.4383, 0.6865, 0.7314, 0.2384, 0.4951, 0.4788]]}
+{"lsn": 87, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "1", "before": null, "after": [2, 0, 34, "product34", "laptops", 357.86, 26, [0.5604, 0.9069, 0.9177, 0.2752, 0.6464, 0.0482, 0.0716, 0.5117]]}
+{"lsn": 88, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "2", "before": null, "after": [2, 0, 35, "product35", "audio", 83.94, 18, [0.3118, 0.6926, 0.849, 0.3716, 0.7013, 0.7364, 0.5946, 0.8563]]}
+{"lsn": 89, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "3", "before": null, "after": [2, 0, 36, "product36", "home", 92.26, 21, [0.4268, 0.9417, 0.7196, 0.7823, 0.495, 0.3936, 0.637, 0.384]]}
+{"lsn": 90, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "4", "before": null, "after": [2, 0, 37, "product37", "laptops", 274.39, 7, [0.5242, 0.0904, 0.2552, 0.101, 0.7369, 0.0837, 0.9748, 0.9692]]}
+{"lsn": 91, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "5", "before": null, "after": [2, 0, 38, "product38", "phones", 225.3, 20, [0.9712, 0.3824, 0.8027, 0.4329, 0.1648, 0.3255, 0.1263, 0.9089]]}
+{"lsn": 92, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "6", "before": null, "after": [2, 0, 39, "product39", "laptops", 64.0, 43, [0.5341, 0.9093, 0.6605, 0.2777, 0.3788, 0.5594, 0.9598, 0.5284]]}
+{"lsn": 93, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "7", "before": null, "after": [2, 0, 40, "product40", "phones", 20.25, 43, [0.2422, 0.2604, 0.1729, 0.1484, 0.2004, 0.3111, 0.7574, 0.8324]]}
+{"lsn": 94, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "8", "before": null, "after": [2, 0, 41, "product41", "home", 396.59, 15, [0.5454, 0.4908, 0.8557, 0.7691, 0.5705, 0.3833, 0.284, 0.1081]]}
+{"lsn": 95, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "9", "before": null, "after": [2, 0, 42, "product42", "phones", 63.45, 5, [0.5453, 0.9649, 0.7611, 0.9735, 0.1366, 0.5004, 0.5726, 0.3113]]}
+{"lsn": 96, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "10", "before": null, "after": [2, 0, 43, "product43", "audio", 380.51, 25, [0.0008, 0.4423, 0.4496, 0.3048, 0.3994, 0.7831, 0.6834, 0.4923]]}
+{"lsn": 97, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "11", "before": null, "after": [2, 0, 44, "product44", "home", 194.28, 40, [0.0039, 0.2776, 0.5982, 0.8817, 0.8294, 0.511, 0.987, 0.4616]]}
+{"lsn": 98, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "12", "before": null, "after": [2, 0, 45, "product45", "home", 469.05, 50, [0.9876, 0.3053, 0.1703, 0.62, 0.531, 0.3594, 0.0035, 0.3892]]}
+{"lsn": 99, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "13", "before": null, "after": [2, 0, 46, "product46", "home", 485.3, 26, [0.8612, 0.5844, 0.7338, 0.8979, 0.7488, 0.4927, 0.7458, 0.6404]]}
+{"lsn": 100, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "14", "before": null, "after": [2, 0, 47, "product47", "audio", 316.69, 31, [0.7213, 0.1561, 0.7789, 0.3973, 0.2703, 0.1782, 0.0734, 0.7761]]}
+{"lsn": 101, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "15", "before": null, "after": [2, 0, 48, "product48", "phones", 177.98, 21, [0.7983, 0.4111, 0.685, 0.3037, 0.4621, 0.2594, 0.1696, 0.5103]]}
+{"lsn": 102, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "16", "before": null, "after": [2, 0, 49, "product49", "audio", 257.59, 42, [0.4226, 0.3552, 0.6568, 0.0197, 0.5072, 0.9461, 0.6904, 0.4019]]}
+{"lsn": 103, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "17", "before": null, "after": [2, 0, 50, "product50", "audio", 304.47, 18, [0.5281, 0.2372, 0.3339, 0.0686, 0.6992, 0.9103, 0.6588, 0.4679]]}
+{"lsn": 104, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "18", "before": null, "after": [2, 0, 51, "product51", "phones", 88.43, 46, [0.7351, 0.9964, 0.5562, 0.3559, 0.7398, 0.3926, 0.3997, 0.4836]]}
+{"lsn": 105, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "19", "before": null, "after": [2, 0, 52, "product52", "audio", 434.03, 26, [0.7161, 0.2588, 0.61, 0.2442, 0.6608, 0.8518, 0.8684, 0.4026]]}
+{"lsn": 106, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "20", "before": null, "after": [2, 0, 53, "product53", "home", 466.9, 20, [0.7854, 0.1899, 0.6259, 0.1656, 0.973, 0.4436, 0.9131, 0.7282]]}
+{"lsn": 107, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "21", "before": null, "after": [2, 0, 54, "product54", "audio", 232.4, 15, [0.1386, 0.1381, 0.7157, 0.3611, 0.7514, 0.2405, 0.7182, 0.7185]]}
+{"lsn": 108, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "22", "before": null, "after": [2, 0, 55, "product55", "audio", 38.77, 19, [0.397, 0.4924, 0.1, 0.1868, 0.0553, 0.5975, 0.8889, 0.2166]]}
+{"lsn": 109, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "23", "before": null, "after": [2, 0, 56, "product56", "phones", 249.76, 38, [0.8149, 0.9641, 0.6132, 0.3424, 0.8379, 0.1181, 0.6926, 0.0952]]}
+{"lsn": 110, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "24", "before": null, "after": [2, 0, 57, "product57", "home", 120.44, 33, [0.3779, 0.1686, 0.2317, 0.8201, 0.4626, 0.5799, 0.2119, 0.7149]]}
+{"lsn": 111, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "25", "before": null, "after": [2, 0, 58, "product58", "audio", 250.68, 12, [0.9095, 0.9944, 0.0462, 0.7974, 0.8576, 0.3196, 0.3831, 0.5803]]}
+{"lsn": 112, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "26", "before": null, "after": [2, 0, 59, "product59", "laptops", 202.96, 46, [0.1523, 0.9137, 0.0152, 0.1452, 0.6648, 0.0571, 0.3795, 0.13]]}
+{"lsn": 113, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "27", "before": null, "after": [2, 0, 60, "product60", "home", 327.82, 24, [0.9061, 0.0355, 0.0609, 0.8406, 0.0428, 0.2736, 0.1174, 0.091]]}
+{"lsn": 114, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "28", "before": null, "after": [2, 0, 61, "product61", "phones", 252.33, 13, [0.7446, 0.6868, 0.8456, 0.663, 0.3897, 0.6311, 0.9696, 0.6416]]}
+{"lsn": 115, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "29", "before": null, "after": [2, 0, 62, "product62", "laptops", 126.49, 42, [0.9352, 0.5905, 0.3496, 0.6054, 0.5603, 0.5222, 0.0608, 0.3532]]}
+{"lsn": 116, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "30", "before": null, "after": [2, 0, 63, "product63", "home", 271.36, 50, [0.8801, 0.4241, 0.6624, 0.7135, 0.7433, 0.7211, 0.7522, 0.2516]]}
+{"lsn": 117, "type": "update", "tx": 2, "seg": "products.row", "page": 1, "slot": "31", "before": null, "after": [2, 0, 64, "product64", "phones", 79.75, 18, [0.8546, 0.8522, 0.0528, 0.0912, 0.8131, 0.4692, 0.3703, 0.9847]]}
+{"lsn": 118, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "0", "before": null, "after": [2, 0, 65, "product65", "phones", 67.68, 7, [0.4433, 0.1282, 0.3952, 0.7076, 0.8823, 0.0246, 0.5245, 0.0904]]}
+{"lsn": 119, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "1", "before": null, "after": [2, 0, 66, "product66", "audio", 47.46, 7, [0.8597, 0.0582, 0.261, 0.7352, 0.2603, 0.3802, 0.1171, 0.6778]]}
+{"lsn": 120, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "2", "before": null, "after": [2, 0, 67, "product67", "phones", 215.29, 20, [0.5027, 0.2054, 0.923, 0.5093, 0.3911, 0.8957, 0.4812, 0.1297]]}
+{"lsn": 121, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "3", "before": null, "after": [2, 0, 68, "product68", "home", 264.25, 40, [0.7194, 0.8348, 0.7013, 0.5356, 0.8968, 0.8316, 0.2913, 0.157]]}
+{"lsn": 122, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "4", "before": null, "after": [2, 0, 69, "product69", "audio", 197.67, 25, [0.0974, 0.3454, 0.5749, 0.0436, 0.8149, 0.6511, 0.3137, 0.2983]]}
+{"lsn": 123, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "5", "before": null, "after": [2, 0, 70, "product70", "audio", 139.97, 38, [0.5011, 0.5261, 0.1488, 0.9144, 0.3256, 0.3276, 0.0688, 0.9794]]}
+{"lsn": 124, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "6", "before": null, "after": [2, 0, 71, "product71", "home", 229.8, 28, [0.9276, 0.9698, 0.8156, 0.9254, 0.9223, 0.8014, 0.1346, 0.5237]]}
+{"lsn": 125, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "7", "before": null, "after": [2, 0, 72, "product72", "audio", 393.05, 49, [0.5738, 0.3386, 0.9906, 0.7969, 0.3701, 0.3074, 0.5983, 0.3405]]}
+{"lsn": 126, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "8", "before": null, "after": [2, 0, 73, "product73", "laptops", 19.39, 21, [0.6872, 0.5628, 0.9068, 0.1846, 0.4111, 0.728, 0.0501, 0.0992]]}
+{"lsn": 127, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "9", "before": null, "after": [2, 0, 74, "product74", "audio", 358.76, 18, [0.2617, 0.6321, 0.5264, 0.0785, 0.0728, 0.8506, 0.6432, 0.1734]]}
+{"lsn": 128, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "10", "before": null, "after": [2, 0, 75, "product75", "home", 15.82, 28, [0.9, 0.4867, 0.8075, 0.2199, 0.2004, 0.4936, 0.8989, 0.2352]]}
+{"lsn": 129, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "11", "before": null, "after": [2, 0, 76, "product76", "home", 339.42, 39, [0.9126, 0.1888, 0.4822, 0.0727, 0.8408, 0.9763, 0.4073, 0.0083]]}
+{"lsn": 130, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "12", "before": null, "after": [2, 0, 77, "product77", "home", 259.57, 36, [0.0764, 0.6158, 0.5101, 0.5783, 0.4256, 0.3518, 0.9879, 0.0064]]}
+{"lsn": 131, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "13", "before": null, "after": [2, 0, 78, "product78", "audio", 349.52, 46, [0.0055, 0.12, 0.3027, 0.8872, 0.7469, 0.9708, 0.543, 0.572]]}
+{"lsn": 132, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "14", "before": null, "after": [2, 0, 79, "product79", "audio", 265.19, 39, [0.9396, 0.9268, 0.5179, 0.6028, 0.5811, 0.4525, 0.1309, 0.4442]]}
+{"lsn": 133, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "15", "before": null, "after": [2, 0, 80, "product80", "laptops", 277.25, 15, [0.2527, 0.0096, 0.4242, 0.6615, 0.0362, 0.4209, 0.2816, 0.659]]}
+{"lsn": 134, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "16", "before": null, "after": [2, 0, 81, "product81", "phones", 449.88, 10, [0.8463, 0.3834, 0.4644, 0.7959, 0.3726, 0.7494, 0.4814, 0.3365]]}
+{"lsn": 135, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "17", "before": null, "after": [2, 0, 82, "product82", "home", 402.75, 35, [0.3545, 0.4152, 0.0182, 0.1721, 0.2602, 0.8579, 0.5896, 0.2871]]}
+{"lsn": 136, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "18", "before": null, "after": [2, 0, 83, "product83", "home", 132.67, 37, [0.2873, 0.4208, 0.2737, 0.3359, 0.914, 0.2155, 0.8296, 0.9493]]}
+{"lsn": 137, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "19", "before": null, "after": [2, 0, 84, "product84", "home", 359.51, 10, [0.0644, 0.2061, 0.1496, 0.7302, 0.1033, 0.1557, 0.7747, 0.099]]}
+{"lsn": 138, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "20", "before": null, "after": [2, 0, 85, "product85", "laptops", 418.01, 10, [0.4277, 0.9548, 0.0509, 0.2183, 0.4219, 0.047, 0.6516, 0.926]]}
+{"lsn": 139, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "21", "before": null, "after": [2, 0, 86, "product86", "home", 418.28, 12, [0.9951, 0.6846, 0.179, 0.8051, 0.7042, 0.0477, 0.2142, 0.6443]]}
+{"lsn": 140, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "22", "before": null, "after": [2, 0, 87, "product87", "home", 66.28, 33, [0.2942, 0.5078, 0.9051, 0.1162, 0.8539, 0.1058, 0.3864, 0.9054]]}
+{"lsn": 141, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "23", "before": null, "after": [2, 0, 88, "product88", "laptops", 87.73, 21, [0.4166, 0.8879, 0.9921, 0.2886, 0.4925, 0.895, 0.5448, 0.2146]]}
+{"lsn": 142, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "24", "before": null, "after": [2, 0, 89, "product89", "audio", 431.22, 11, [0.0086, 0.989, 0.6573, 0.9258, 0.9687, 0.2675, 0.5405, 0.4403]]}
+{"lsn": 143, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "25", "before": null, "after": [2, 0, 90, "product90", "phones", 118.14, 22, [0.2703, 0.2463, 0.1483, 0.2563, 0.4077, 0.63, 0.9035, 0.0584]]}
+{"lsn": 144, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "26", "before": null, "after": [2, 0, 91, "product91", "laptops", 473.2, 22, [0.2798, 0.6954, 0.2671, 0.2144, 0.3677, 0.4705, 0.3384, 0.6057]]}
+{"lsn": 145, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "27", "before": null, "after": [2, 0, 92, "product92", "laptops", 370.91, 42, [0.6942, 0.5348, 0.0582, 0.326, 0.6901, 0.6451, 0.812, 0.8915]]}
+{"lsn": 146, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "28", "before": null, "after": [2, 0, 93, "product93", "audio", 313.16, 35, [0.33, 0.1279, 0.1401, 0.2565, 0.088, 0.5388, 0.7029, 0.5631]]}
+{"lsn": 147, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "29", "before": null, "after": [2, 0, 94, "product94", "phones", 116.99, 17, [0.503, 0.6599, 0.3079, 0.3276, 0.7738, 0.8217, 0.8222, 0.2203]]}
+{"lsn": 148, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "30", "before": null, "after": [2, 0, 95, "product95", "laptops", 143.69, 45, [0.985, 0.3411, 0.6011, 0.5184, 0.0231, 0.3298, 0.1394, 0.2508]]}
+{"lsn": 149, "type": "update", "tx": 2, "seg": "products.row", "page": 2, "slot": "31", "before": null, "after": [2, 0, 96, "product96", "laptops", 342.2, 7, [0.347, 0.0918, 0.9988, 0.3, 0.249, 0.5296, 0.3618, 0.0783]]}
+{"lsn": 150, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "0", "before": null, "after": [2, 0, 97, "product97", "home", 189.17, 45, [0.6913, 0.0939, 0.3288, 0.008, 0.8882, 0.959, 0.1122, 0.9233]]}
+{"lsn": 151, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "1", "before": null, "after": [2, 0, 98, "product98", "laptops", 305.05, 22, [0.4052, 0.679, 0.6206, 0.5277, 0.5644, 0.5358, 0.3938, 0.8983]]}
+{"lsn": 152, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "2", "before": null, "after": [2, 0, 99, "product99", "audio", 276.82, 8, [0.6001, 0.1099, 0.2406, 0.8972, 0.2745, 0.02, 0.5388, 0.9448]]}
+{"lsn": 153, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "3", "before": null, "after": [2, 0, 100, "product100", "audio", 239.25, 30, [0.7089, 0.7449, 0.0691, 0.9775, 0.3631, 0.5555, 0.8045, 0.5074]]}
+{"lsn": 154, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "4", "before": null, "after": [2, 0, 101, "product101", "phones", 311.43, 33, [0.6824, 0.1558, 0.9135, 0.1419, 0.8791, 0.2163, 0.8416, 0.8482]]}
+{"lsn": 155, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "5", "before": null, "after": [2, 0, 102, "product102", "audio", 185.72, 23, [0.1598, 0.8491, 0.3817, 0.4397, 0.1179, 0.601, 0.2698, 0.6669]]}
+{"lsn": 156, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "6", "before": null, "after": [2, 0, 103, "product103", "phones", 270.95, 5, [0.9197, 0.6429, 0.3795, 0.5619, 0.8828, 0.4595, 0.7792, 0.5986]]}
+{"lsn": 157, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "7", "before": null, "after": [2, 0, 104, "product104", "home", 141.65, 28, [0.4084, 0.6058, 0.0533, 0.4708, 0.0374, 0.7041, 0.0006, 0.0421]]}
+{"lsn": 158, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "8", "before": null, "after": [2, 0, 105, "product105", "phones", 295.76, 38, [0.5081, 0.3563, 0.2709, 0.9836, 0.909, 0.6549, 0.8021, 0.8197]]}
+{"lsn": 159, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "9", "before": null, "after": [2, 0, 106, "product106", "laptops", 464.13, 44, [0.2398, 0.5624, 0.3577, 0.1587, 0.7769, 0.9163, 0.3137, 0.8798]]}
+{"lsn": 160, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "10", "before": null, "after": [2, 0, 107, "product107", "audio", 130.48, 45, [0.9958, 0.7721, 0.0557, 0.4349, 0.3763, 0.2939, 0.8161, 0.441]]}
+{"lsn": 161, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "11", "before": null, "after": [2, 0, 108, "product108", "laptops", 319.29, 38, [0.1444, 0.3415, 0.1135, 0.513, 0.543, 0.6259, 0.8944, 0.7575]]}
+{"lsn": 162, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "12", "before": null, "after": [2, 0, 109, "product109", "phones", 487.72, 6, [0.4803, 0.2092, 0.6316, 0.9531, 0.3972, 0.2278, 0.2484, 0.9749]]}
+{"lsn": 163, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "13", "before": null, "after": [2, 0, 110, "product110", "audio", 330.02, 48, [0.4613, 0.4712, 0.4926, 0.7732, 0.7232, 0.1938, 0.4406, 0.542]]}
+{"lsn": 164, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "14", "before": null, "after": [2, 0, 111, "product111", "home", 463.75, 13, [0.1499, 0.3761, 0.109, 0.0262, 0.0746, 0.183, 0.7661, 0.6672]]}
+{"lsn": 165, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "15", "before": null, "after": [2, 0, 112, "product112", "audio", 459.39, 14, [0.9721, 0.826, 0.9468, 0.0188, 0.3965, 0.6338, 0.7361, 0.9127]]}
+{"lsn": 166, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "16", "before": null, "after": [2, 0, 113, "product113", "home", 495.87, 39, [0.8039, 0.9822, 0.9072, 0.6623, 0.3425, 0.2392, 0.775, 0.9354]]}
+{"lsn": 167, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "17", "before": null, "after": [2, 0, 114, "product114", "laptops", 91.93, 42, [0.0216, 0.2169, 0.2357, 0.0405, 0.5157, 0.1902, 0.504, 0.6119]]}
+{"lsn": 168, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "18", "before": null, "after": [2, 0, 115, "product115", "phones", 127.72, 34, [0.1191, 0.6439, 0.387, 0.56, 0.6414, 0.4789, 0.9781, 0.2392]]}
+{"lsn": 169, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "19", "before": null, "after": [2, 0, 116, "product116", "phones", 15.32, 24, [0.4664, 0.7229, 0.1667, 0.1332, 0.5617, 0.8267, 0.7706, 0.6365]]}
+{"lsn": 170, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "20", "before": null, "after": [2, 0, 117, "product117", "home", 279.14, 49, [0.3955, 0.3891, 0.2007, 0.8169, 0.36, 0.1515, 0.5669, 0.8448]]}
+{"lsn": 171, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "21", "before": null, "after": [2, 0, 118, "product118", "phones", 366.86, 26, [0.9284, 0.2585, 0.2523, 0.3843, 0.5655, 0.0135, 0.9539, 0.9588]]}
+{"lsn": 172, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "22", "before": null, "after": [2, 0, 119, "product119", "laptops", 102.27, 42, [0.5376, 0.1984, 0.4292, 0.8719, 0.5776, 0.5539, 0.3913, 0.1958]]}
+{"lsn": 173, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "23", "before": null, "after": [2, 0, 120, "product120", "phones", 80.77, 47, [0.0575, 0.7463, 0.3826, 0.6824, 0.591, 0.1292, 0.5385, 0.0742]]}
+{"lsn": 174, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "24", "before": null, "after": [2, 0, 121, "product121", "laptops", 425.71, 13, [0.2857, 0.6618, 0.9868, 0.3569, 0.8386, 0.2251, 0.7093, 0.3477]]}
+{"lsn": 175, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "25", "before": null, "after": [2, 0, 122, "product122", "audio", 48.85, 24, [0.2088, 0.4635, 0.2903, 0.8102, 0.5926, 0.6152, 0.7547, 0.2549]]}
+{"lsn": 176, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "26", "before": null, "after": [2, 0, 123, "product123", "phones", 30.77, 25, [0.1599, 0.1324, 0.9233, 0.8219, 0.1125, 0.4353, 0.5865, 0.7447]]}
+{"lsn": 177, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "27", "before": null, "after": [2, 0, 124, "product124", "home", 65.18, 50, [0.2122, 0.9472, 0.6609, 0.5174, 0.8139, 0.5783, 0.7251, 0.7177]]}
+{"lsn": 178, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "28", "before": null, "after": [2, 0, 125, "product125", "laptops", 493.14, 41, [0.378, 0.482, 0.6136, 0.2677, 0.6384, 0.6716, 0.9214, 0.5029]]}
+{"lsn": 179, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "29", "before": null, "after": [2, 0, 126, "product126", "home", 484.04, 47, [0.4212, 0.272, 0.0977, 0.831, 0.1296, 0.5595, 0.4539, 0.0448]]}
+{"lsn": 180, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "30", "before": null, "after": [2, 0, 127, "product127", "laptops", 200.0, 39, [0.8223, 0.3362, 0.2435, 0.0771, 0.7461, 0.8464, 0.8338, 0.1888]]}
+{"lsn": 181, "type": "update", "tx": 2, "seg": "products.row", "page": 3, "slot": "31", "before": null, "after": [2, 0, 128, "product128", "laptops", 299.68, 17, [0.8473, 0.3848, 0.3605, 0.2327, 0.6586, 0.5861, 0.7571, 0.9845]]}
+{"lsn": 182, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "0", "before": null, "after": [2, 0, 129, "product129", "audio", 453.41, 34, [0.0442, 0.6106, 0.8913, 0.8538, 0.9385, 0.4692, 0.5833, 0.0649]]}
+{"lsn": 183, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "1", "before": null, "after": [2, 0, 130, "product130", "home", 50.53, 30, [0.7967, 0.8421, 0.6461, 0.3944, 0.9057, 0.4706, 0.9346, 0.5522]]}
+{"lsn": 184, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "2", "before": null, "after": [2, 0, 131, "product131", "home", 13.63, 24, [0.5887, 0.3173, 0.1494, 0.5893, 0.851, 0.2778, 0.865, 0.7871]]}
+{"lsn": 185, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "3", "before": null, "after": [2, 0, 132, "product132", "audio", 210.49, 38, [0.7909, 0.5756, 0.1135, 0.5738, 0.0144, 0.9022, 0.3367, 0.3683]]}
+{"lsn": 186, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "4", "before": null, "after": [2, 0, 133, "product133", "phones", 320.54, 42, [0.0742, 0.8962, 0.0838, 0.5396, 0.3345, 0.9191, 0.5441, 0.9226]]}
+{"lsn": 187, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "5", "before": null, "after": [2, 0, 134, "product134", "audio", 183.62, 14, [0.896, 0.1482, 0.1079, 0.3172, 0.5086, 0.8215, 0.9957, 0.8519]]}
+{"lsn": 188, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "6", "before": null, "after": [2, 0, 135, "product135", "audio", 23.61, 9, [0.7675, 0.2466, 0.7904, 0.7546, 0.397, 0.2839, 0.7858, 0.0835]]}
+{"lsn": 189, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "7", "before": null, "after": [2, 0, 136, "product136", "laptops", 452.68, 22, [0.4138, 0.1263, 0.5508, 0.6411, 0.2349, 0.0988, 0.7217, 0.0471]]}
+{"lsn": 190, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "8", "before": null, "after": [2, 0, 137, "product137", "audio", 394.76, 18, [0.822, 0.0751, 0.3155, 0.9258, 0.8594, 0.1333, 0.4422, 0.3639]]}
+{"lsn": 191, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "9", "before": null, "after": [2, 0, 138, "product138", "phones", 19.21, 25, [0.4175, 0.1638, 0.557, 0.7069, 0.7021, 0.6294, 0.5259, 0.1844]]}
+{"lsn": 192, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "10", "before": null, "after": [2, 0, 139, "product139", "laptops", 120.26, 42, [0.13, 0.5867, 0.1224, 0.2666, 0.1963, 0.0553, 0.9624, 0.3349]]}
+{"lsn": 193, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "11", "before": null, "after": [2, 0, 140, "product140", "audio", 113.79, 45, [0.0094, 0.9817, 0.0323, 0.2533, 0.552, 0.0092, 0.7647, 0.0847]]}
+{"lsn": 194, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "12", "before": null, "after": [2, 0, 141, "product141", "laptops", 22.38, 38, [0.2003, 0.443, 0.243, 0.5059, 0.3249, 0.9444, 0.0735, 0.5943]]}
+{"lsn": 195, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "13", "before": null, "after": [2, 0, 142, "product142", "laptops", 343.78, 24, [0.9554, 0.5813, 0.6137, 0.3635, 0.4873, 0.93, 0.6592, 0.578]]}
+{"lsn": 196, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "14", "before": null, "after": [2, 0, 143, "product143", "home", 414.52, 42, [0.3436, 0.0741, 0.4202, 0.7016, 0.8042, 0.952, 0.8322, 0.5636]]}
+{"lsn": 197, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "15", "before": null, "after": [2, 0, 144, "product144", "home", 301.98, 41, [0.9052, 0.768, 0.6037, 0.1654, 0.2683, 0.8194, 0.3015, 0.7649]]}
+{"lsn": 198, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "16", "before": null, "after": [2, 0, 145, "product145", "home", 305.65, 21, [0.2554, 0.0147, 0.7574, 0.7819, 0.4575, 0.3555, 0.508, 0.2091]]}
+{"lsn": 199, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "17", "before": null, "after": [2, 0, 146, "product146", "home", 463.12, 49, [0.9885, 0.1448, 0.8623, 0.0543, 0.1112, 0.8715, 0.9155, 0.2558]]}
+{"lsn": 200, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "18", "before": null, "after": [2, 0, 147, "product147", "phones", 156.69, 5, [0.3245, 0.3088, 0.878, 0.824, 0.0497, 0.7166, 0.3286, 0.6715]]}
+{"lsn": 201, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "19", "before": null, "after": [2, 0, 148, "product148", "phones", 68.54, 49, [0.2943, 0.4097, 0.3408, 0.0272, 0.6441, 0.6896, 0.7555, 0.7568]]}
+{"lsn": 202, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "20", "before": null, "after": [2, 0, 149, "product149", "audio", 154.75, 29, [0.4204, 0.5264, 0.4614, 0.8663, 0.0742, 0.199, 0.9375, 0.6079]]}
+{"lsn": 203, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "21", "before": null, "after": [2, 0, 150, "product150", "laptops", 316.73, 20, [0.7132, 0.3794, 0.6219, 0.7201, 0.2993, 0.7188, 0.3601, 0.7127]]}
+{"lsn": 204, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "22", "before": null, "after": [2, 0, 151, "product151", "audio", 224.91, 15, [0.6753, 0.0312, 0.3708, 0.5539, 0.8744, 0.5132, 0.3176, 0.6038]]}
+{"lsn": 205, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "23", "before": null, "after": [2, 0, 152, "product152", "audio", 406.15, 47, [0.2761, 0.0113, 0.3107, 0.0864, 0.4919, 0.5011, 0.8702, 0.7479]]}
+{"lsn": 206, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "24", "before": null, "after": [2, 0, 153, "product153", "audio", 221.2, 19, [0.0542, 0.5969, 0.5142, 0.1631, 0.2921, 0.0483, 0.8843, 0.2182]]}
+{"lsn": 207, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "25", "before": null, "after": [2, 0, 154, "product154", "phones", 214.36, 50, [0.8525, 0.0662, 0.009, 0.5379, 0.3327, 0.0187, 0.0088, 0.2114]]}
+{"lsn": 208, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "26", "before": null, "after": [2, 0, 155, "product155", "laptops", 136.8, 42, [0.5507, 0.2514, 0.2335, 0.2107, 0.887, 0.2386, 0.5553, 0.4526]]}
+{"lsn": 209, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "27", "before": null, "after": [2, 0, 156, "product156", "audio", 166.71, 12, [0.016, 0.185, 0.6401, 0.7615, 0.2184, 0.1765, 0.9057, 0.0978]]}
+{"lsn": 210, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "28", "before": null, "after": [2, 0, 157, "product157", "audio", 439.64, 14, [0.0628, 0.4432, 0.2309, 0.7476, 0.9618, 0.0583, 0.0893, 0.2002]]}
+{"lsn": 211, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "29", "before": null, "after": [2, 0, 158, "product158", "laptops", 334.06, 12, [0.0574, 0.054, 0.7284, 0.0874, 0.7863, 0.7424, 0.9384, 0.714]]}
+{"lsn": 212, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "30", "before": null, "after": [2, 0, 159, "product159", "home", 436.22, 7, [0.7239, 0.765, 0.3258, 0.3572, 0.7644, 0.9224, 0.8673, 0.3824]]}
+{"lsn": 213, "type": "update", "tx": 2, "seg": "products.row", "page": 4, "slot": "31", "before": null, "after": [2, 0, 160, "product160", "home", 49.24, 20, [0.832, 0.4893, 0.3437, 0.1786, 0.6491, 0.2397, 0.7729, 0.4366]]}
+{"lsn": 214, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "0", "before": null, "after": [2, 0, 161, "product161", "audio", 268.47, 26, [0.7548, 0.3705, 0.4563, 0.3519, 0.396, 0.4713, 0.0171, 0.1273]]}
+{"lsn": 215, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "1", "before": null, "after": [2, 0, 162, "product162", "laptops", 154.6, 13, [0.8716, 0.7114, 0.1495, 0.4577, 0.6273, 0.1352, 0.0797, 0.612]]}
+{"lsn": 216, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "2", "before": null, "after": [2, 0, 163, "product163", "laptops", 181.2, 25, [0.1715, 0.8559, 0.3097, 0.4284, 0.55, 0.8863, 0.9164, 0.8448]]}
+{"lsn": 217, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "3", "before": null, "after": [2, 0, 164, "product164", "audio", 39.25, 16, [0.4796, 0.035, 0.0469, 0.955, 0.6495, 0.7354, 0.3661, 0.9344]]}
+{"lsn": 218, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "4", "before": null, "after": [2, 0, 165, "product165", "audio", 429.71, 37, [0.627, 0.6658, 0.3421, 0.1204, 0.9486, 0.0326, 0.2709, 0.6139]]}
+{"lsn": 219, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "5", "before": null, "after": [2, 0, 166, "product166", "laptops", 35.88, 24, [0.3271, 0.403, 0.3597, 0.0495, 0.9418, 0.6977, 0.0068, 0.0971]]}
+{"lsn": 220, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "6", "before": null, "after": [2, 0, 167, "product167", "laptops", 115.27, 37, [0.8903, 0.1409, 0.2281, 0.3114, 0.5107, 0.9011, 0.5395, 0.9036]]}
+{"lsn": 221, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "7", "before": null, "after": [2, 0, 168, "product168", "home", 432.04, 33, [0.5808, 0.475, 0.5125, 0.3556, 0.4331, 0.0742, 0.2052, 0.763]]}
+{"lsn": 222, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "8", "before": null, "after": [2, 0, 169, "product169", "laptops", 387.39, 6, [0.1636, 0.3629, 0.0493, 0.3603, 0.6097, 0.678, 0.8673, 0.0871]]}
+{"lsn": 223, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "9", "before": null, "after": [2, 0, 170, "product170", "laptops", 302.8, 15, [0.5751, 0.838, 0.6706, 0.9853, 0.0179, 0.3161, 0.4804, 0.0362]]}
+{"lsn": 224, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "10", "before": null, "after": [2, 0, 171, "product171", "phones", 427.37, 36, [0.5592, 0.1355, 0.0683, 0.3188, 0.7415, 0.5672, 0.9968, 0.6051]]}
+{"lsn": 225, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "11", "before": null, "after": [2, 0, 172, "product172", "phones", 243.06, 31, [0.8511, 0.2621, 0.9912, 0.6458, 0.323, 0.9898, 0.9085, 0.2258]]}
+{"lsn": 226, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "12", "before": null, "after": [2, 0, 173, "product173", "audio", 417.93, 21, [0.8694, 0.9521, 0.416, 0.012, 0.1624, 0.2908, 0.1158, 0.4306]]}
+{"lsn": 227, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "13", "before": null, "after": [2, 0, 174, "product174", "laptops", 142.77, 46, [0.719, 0.4942, 0.2813, 0.2559, 0.1724, 0.1428, 0.0946, 0.3569]]}
+{"lsn": 228, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "14", "before": null, "after": [2, 0, 175, "product175", "laptops", 200.94, 33, [0.15, 0.4811, 0.6978, 0.0378, 0.6397, 0.079, 0.0705, 0.5194]]}
+{"lsn": 229, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "15", "before": null, "after": [2, 0, 176, "product176", "home", 287.14, 49, [0.3273, 0.5204, 0.1704, 0.7082, 0.3977, 0.386, 0.7245, 0.8307]]}
+{"lsn": 230, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "16", "before": null, "after": [2, 0, 177, "product177", "home", 86.87, 42, [0.3731, 0.8407, 0.3683, 0.3529, 0.2375, 0.6449, 0.5467, 0.8513]]}
+{"lsn": 231, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "17", "before": null, "after": [2, 0, 178, "product178", "home", 380.21, 27, [0.1952, 0.1347, 0.9304, 0.0451, 0.3641, 0.3372, 0.8082, 0.5688]]}
+{"lsn": 232, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "18", "before": null, "after": [2, 0, 179, "product179", "home", 9.15, 19, [0.8844, 0.6094, 0.4441, 0.1635, 0.2084, 0.4003, 0.4659, 0.3148]]}
+{"lsn": 233, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "19", "before": null, "after": [2, 0, 180, "product180", "laptops", 495.75, 26, [0.1316, 0.8054, 0.7415, 0.5303, 0.2343, 0.7066, 0.4681, 0.5104]]}
+{"lsn": 234, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "20", "before": null, "after": [2, 0, 181, "product181", "audio", 89.04, 44, [0.5073, 0.3088, 0.8427, 0.2067, 0.6735, 0.6822, 0.8134, 0.3405]]}
+{"lsn": 235, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "21", "before": null, "after": [2, 0, 182, "product182", "home", 193.11, 46, [0.5128, 0.1789, 0.8874, 0.4494, 0.5332, 0.3638, 0.2064, 0.0852]]}
+{"lsn": 236, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "22", "before": null, "after": [2, 0, 183, "product183", "phones", 53.16, 29, [0.1373, 0.3972, 0.475, 0.522, 0.5936, 0.5872, 0.9469, 0.5904]]}
+{"lsn": 237, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "23", "before": null, "after": [2, 0, 184, "product184", "home", 197.92, 27, [0.7759, 0.1735, 0.5979, 0.1804, 0.7757, 0.5564, 0.7986, 0.0649]]}
+{"lsn": 238, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "24", "before": null, "after": [2, 0, 185, "product185", "laptops", 225.6, 25, [0.4416, 0.8889, 0.1016, 0.0538, 0.4683, 0.9305, 0.4653, 0.5075]]}
+{"lsn": 239, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "25", "before": null, "after": [2, 0, 186, "product186", "laptops", 203.62, 32, [0.8834, 0.6136, 0.8561, 0.5055, 0.3195, 0.3499, 0.1372, 0.1935]]}
+{"lsn": 240, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "26", "before": null, "after": [2, 0, 187, "product187", "laptops", 444.08, 46, [0.8772, 0.1034, 0.103, 0.0526, 0.1517, 0.3745, 0.3216, 0.2801]]}
+{"lsn": 241, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "27", "before": null, "after": [2, 0, 188, "product188", "phones", 196.83, 50, [0.4454, 0.7408, 0.3031, 0.5812, 0.3131, 0.753, 0.1741, 0.4894]]}
+{"lsn": 242, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "28", "before": null, "after": [2, 0, 189, "product189", "home", 80.9, 11, [0.5381, 0.5361, 0.3163, 0.8241, 0.9515, 0.559, 0.6355, 0.7236]]}
+{"lsn": 243, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "29", "before": null, "after": [2, 0, 190, "product190", "audio", 283.37, 34, [0.3233, 0.691, 0.8237, 0.9077, 0.1661, 0.5366, 0.8588, 0.9335]]}
+{"lsn": 244, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "30", "before": null, "after": [2, 0, 191, "product191", "phones", 391.41, 44, [0.7597, 0.3283, 0.9426, 0.3443, 0.3616, 0.5953, 0.6607, 0.4088]]}
+{"lsn": 245, "type": "update", "tx": 2, "seg": "products.row", "page": 5, "slot": "31", "before": null, "after": [2, 0, 192, "product192", "audio", 454.01, 25, [0.3974, 0.6986, 0.6698, 0.1756, 0.3887, 0.9019, 0.9599, 0.6042]]}
+{"lsn": 246, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "0", "before": null, "after": [2, 0, 193, "product193", "laptops", 120.78, 44, [0.3203, 0.2038, 0.8713, 0.0957, 0.004, 0.351, 0.8086, 0.952]]}
+{"lsn": 247, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "1", "before": null, "after": [2, 0, 194, "product194", "phones", 269.14, 16, [0.7535, 0.1443, 0.437, 0.5422, 0.6378, 0.7008, 0.9733, 0.9422]]}
+{"lsn": 248, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "2", "before": null, "after": [2, 0, 195, "product195", "laptops", 101.0, 15, [0.97, 0.1605, 0.9682, 0.1198, 0.585, 0.1299, 0.1338, 0.3338]]}
+{"lsn": 249, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "3", "before": null, "after": [2, 0, 196, "product196", "audio", 299.36, 6, [0.3586, 0.1742, 0.235, 0.497, 0.4887, 0.9226, 0.0898, 0.5329]]}
+{"lsn": 250, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "4", "before": null, "after": [2, 0, 197, "product197", "laptops", 108.47, 50, [0.1379, 0.8936, 0.3485, 0.0649, 0.4752, 0.529, 0.8872, 0.7191]]}
+{"lsn": 251, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "5", "before": null, "after": [2, 0, 198, "product198", "laptops", 346.14, 5, [0.7225, 0.304, 0.267, 0.519, 0.0719, 0.1059, 0.8032, 0.857]]}
+{"lsn": 252, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "6", "before": null, "after": [2, 0, 199, "product199", "home", 169.27, 33, [0.7186, 0.9941, 0.5227, 0.652, 0.6671, 0.1427, 0.3715, 0.3489]]}
+{"lsn": 253, "type": "update", "tx": 2, "seg": "products.row", "page": 6, "slot": "7", "before": null, "after": [2, 0, 200, "product200", "home", 208.64, 28, [0.9658, 0.9229, 0.1956, 0.1448, 0.24, 0.241, 0.3936, 0.7845]]}
+{"lsn": 254, "type": "commit", "tx": 2}
+{"lsn": 255, "type": "begin", "tx": 3}
+{"lsn": 256, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "0", "before": null, "after": [3, 0, 1, 29, "1996-02-02"]}
+{"lsn": 257, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "1", "before": null, "after": [3, 0, 2, 12, "1998-09-01"]}
+{"lsn": 258, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "2", "before": null, "after": [3, 0, 3, 3, "1995-05-14"]}
+{"lsn": 259, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "3", "before": null, "after": [3, 0, 4, 9, "1998-04-23"]}
+{"lsn": 260, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "4", "before": null, "after": [3, 0, 5, 50, "1997-06-14"]}
+{"lsn": 261, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "5", "before": null, "after": [3, 0, 6, 50, "1994-10-24"]}
+{"lsn": 262, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "6", "before": null, "after": [3, 0, 7, 4, "1996-08-05"]}
+{"lsn": 263, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "7", "before": null, "after": [3, 0, 8, 45, "1996-06-19"]}
+{"lsn": 264, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "8", "before": null, "after": [3, 0, 9, 4, "1994-02-27"]}
+{"lsn": 265, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "9", "before": null, "after": [3, 0, 10, 16, "1997-11-04"]}
+{"lsn": 266, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "10", "before": null, "after": [3, 0, 11, 28, "1993-01-12"]}
+{"lsn": 267, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "11", "before": null, "after": [3, 0, 12, 9, "1993-05-01"]}
+{"lsn": 268, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "12", "before": null, "after": [3, 0, 13, 31, "1997-01-16"]}
+{"lsn": 269, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "13", "before": null, "after": [3, 0, 14, 5, "1998-10-14"]}
+{"lsn": 270, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "14", "before": null, "after": [3, 0, 15, 6, "1995-09-20"]}
+{"lsn": 271, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "15", "before": null, "after": [3, 0, 16, 33, "1992-03-18"]}
+{"lsn": 272, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "16", "before": null, "after": [3, 0, 17, 44, "1997-07-21"]}
+{"lsn": 273, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "17", "before": null, "after": [3, 0, 18, 39, "1996-07-08"]}
+{"lsn": 274, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "18", "before": null, "after": [3, 0, 19, 34, "1995-08-27"]}
+{"lsn": 275, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "19", "before": null, "after": [3, 0, 20, 47, "1994-08-04"]}
+{"lsn": 276, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "20", "before": null, "after": [3, 0, 21, 5, "1993-10-20"]}
+{"lsn": 277, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "21", "before": null, "after": [3, 0, 22, 45, "1994-02-04"]}
+{"lsn": 278, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "22", "before": null, "after": [3, 0, 23, 23, "1992-04-04"]}
+{"lsn": 279, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "23", "before": null, "after": [3, 0, 24, 45, "1997-10-03"]}
+{"lsn": 280, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "24", "before": null, "after": [3, 0, 25, 1, "1996-07-08"]}
+{"lsn": 281, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "25", "before": null, "after": [3, 0, 26, 6, "1994-08-20"]}
+{"lsn": 282, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "26", "before": null, "after": [3, 0, 27, 4, "1996-07-18"]}
+{"lsn": 283, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "27", "before": null, "after": [3, 0, 28, 20, "1995-11-02"]}
+{"lsn": 284, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "28", "before": null, "after": [3, 0, 29, 43, "1996-01-09"]}
+{"lsn": 285, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "29", "before": null, "after": [3, 0, 30, 40, "1995-08-08"]}
+{"lsn": 286, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "30", "before": null, "after": [3, 0, 31, 18, "1998-06-25"]}
+{"lsn": 287, "type": "update", "tx": 3, "seg": "orders.row", "page": 0, "slot": "31", "before": null, "after": [3, 0, 32, 31, "1995-09-02"]}
+{"lsn": 288, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "0", "before": null, "after": [3, 0, 33, 18, "1996-03-24"]}
+{"lsn": 289, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "1", "before": null, "after": [3, 0, 34, 46, "1995-08-10"]}
+{"lsn": 290, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "2", "before": null, "after": [3, 0, 35, 38, "1996-03-11"]}
+{"lsn": 291, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "3", "before": null, "after": [3, 0, 36, 33, "1997-07-25"]}
+{"lsn": 292, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "4", "before": null, "after": [3, 0, 37, 43, "1997-07-22"]}
+{"lsn": 293, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "5", "before": null, "after": [3, 0, 38, 36, "1996-07-16"]}
+{"lsn": 294, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "6", "before": null, "after": [3, 0, 39, 49, "1997-04-10"]}
+{"lsn": 295, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "7", "before": null, "after": [3, 0, 40, 2, "1992-03-16"]}
+{"lsn": 296, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "8", "before": null, "after": [3, 0, 41, 8, "1998-06-09"]}
+{"lsn": 297, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "9", "before": null, "after": [3, 0, 42, 20, "1998-09-10"]}
+{"lsn": 298, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "10", "before": null, "after": [3, 0, 43, 9, "1992-09-05"]}
+{"lsn": 299, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "11", "before": null, "after": [3, 0, 44, 30, "1998-01-15"]}
+{"lsn": 300, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "12", "before": null, "after": [3, 0, 45, 31, "1997-10-11"]}
+{"lsn": 301, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "13", "before": null, "after": [3, 0, 46, 35, "1994-03-23"]}
+{"lsn": 302, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "14", "before": null, "after": [3, 0, 47, 1, "1996-04-25"]}
+{"lsn": 303, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "15", "before": null, "after": [3, 0, 48, 18, "1996-02-26"]}
+{"lsn": 304, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "16", "before": null, "after": [3, 0, 49, 30, "1994-01-21"]}
+{"lsn": 305, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "17", "before": null, "after": [3, 0, 50, 18, "1997-09-23"]}
+{"lsn": 306, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "18", "before": null, "after": [3, 0, 51, 2, "1996-07-04"]}
+{"lsn": 307, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "19", "before": null, "after": [3, 0, 52, 7, "1997-06-20"]}
+{"lsn": 308, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "20", "before": null, "after": [3, 0, 53, 40, "1997-12-23"]}
+{"lsn": 309, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "21", "before": null, "after": [3, 0, 54, 37, "1995-02-20"]}
+{"lsn": 310, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "22", "before": null, "after": [3, 0, 55, 32, "1996-06-19"]}
+{"lsn": 311, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "23", "before": null, "after": [3, 0, 56, 44, "1992-04-06"]}
+{"lsn": 312, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "24", "before": null, "after": [3, 0, 57, 4, "1996-02-26"]}
+{"lsn": 313, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "25", "before": null, "after": [3, 0, 58, 3, "1992-09-17"]}
+{"lsn": 314, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "26", "before": null, "after": [3, 0, 59, 20, "1998-04-06"]}
+{"lsn": 315, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "27", "before": null, "after": [3, 0, 60, 35, "1993-04-28"]}
+{"lsn": 316, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "28", "before": null, "after": [3, 0, 61, 14, "1992-09-12"]}
+{"lsn": 317, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "29", "before": null, "after": [3, 0, 62, 45, "1998-10-14"]}
+{"lsn": 318, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "30", "before": null, "after": [3, 0, 63, 18, "1996-03-10"]}
+{"lsn": 319, "type": "update", "tx": 3, "seg": "orders.row", "page": 1, "slot": "31", "before": null, "after": [3, 0, 64, 37, "1998-04-03"]}
+{"lsn": 320, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "0", "before": null, "after": [3, 0, 65, 39, "1994-01-01"]}
+{"lsn": 321, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "1", "before": null, "after": [3, 0, 66, 28, "1996-05-27"]}
+{"lsn": 322, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "2", "before": null, "after": [3, 0, 67, 31, "1995-07-27"]}
+{"lsn": 323, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "3", "before": null, "after": [3, 0, 68, 5, "1993-04-25"]}
+{"lsn": 324, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "4", "before": null, "after": [3, 0, 69, 44, "1992-11-27"]}
+{"lsn": 325, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "5", "before": null, "after": [3, 0, 70, 49, "1995-07-12"]}
+{"lsn": 326, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "6", "before": null, "after": [3, 0, 71, 23, "1996-03-06"]}
+{"lsn": 327, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "7", "before": null, "after": [3, 0, 72, 15, "1993-01-12"]}
+{"lsn": 328, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "8", "before": null, "after": [3, 0, 73, 5, "1998-08-11"]}
+{"lsn": 329, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "9", "before": null, "after": [3, 0, 74, 14, "1993-05-05"]}
+{"lsn": 330, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "10", "before": null, "after": [3, 0, 75, 45, "1997-09-13"]}
+{"lsn": 331, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "11", "before": null, "after": [3, 0, 76, 7, "1995-11-24"]}
+{"lsn": 332, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "12", "before": null, "after": [3, 0, 77, 40, "1992-08-10"]}
+{"lsn": 333, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "13", "before": null, "after": [3, 0, 78, 17, "1998-12-10"]}
+{"lsn": 334, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "14", "before": null, "after": [3, 0, 79, 14, "1998-03-23"]}
+{"lsn": 335, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "15", "before": null, "after": [3, 0, 80, 41, "1995-11-02"]}
+{"lsn": 336, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "16", "before": null, "after": [3, 0, 81, 50, "1995-08-18"]}
+{"lsn": 337, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "17", "before": null, "after": [3, 0, 82, 2, "1993-04-28"]}
+{"lsn": 338, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "18", "before": null, "after": [3, 0, 83, 32, "1997-02-10"]}
+{"lsn": 339, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "19", "before": null, "after": [3, 0, 84, 45, "1996-07-07"]}
+{"lsn": 340, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "20", "before": null, "after": [3, 0, 85, 34, "1994-02-08"]}
+{"lsn": 341, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "21", "before": null, "after": [3, 0, 86, 16, "1995-10-04"]}
+{"lsn": 342, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "22", "before": null, "after": [3, 0, 87, 12, "1995-06-23"]}
+{"lsn": 343, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "23", "before": null, "after": [3, 0, 88, 42, "1996-11-20"]}
+{"lsn": 344, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "24", "before": null, "after": [3, 0, 89, 28, "1995-09-14"]}
+{"lsn": 345, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "25", "before": null, "after": [3, 0, 90, 49, "1992-11-13"]}
+{"lsn": 346, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "26", "before": null, "after": [3, 0, 91, 10, "1995-03-02"]}
+{"lsn": 347, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "27", "before": null, "after": [3, 0, 92, 19, "1995-10-14"]}
+{"lsn": 348, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "28", "before": null, "after": [3, 0, 93, 41, "1992-04-20"]}
+{"lsn": 349, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "29", "before": null, "after": [3, 0, 94, 18, "1995-10-14"]}
+{"lsn": 350, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "30", "before": null, "after": [3, 0, 95, 17, "1996-02-11"]}
+{"lsn": 351, "type": "update", "tx": 3, "seg": "orders.row", "page": 2, "slot": "31", "before": null, "after": [3, 0, 96, 10, "1996-12-18"]}
+{"lsn": 352, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "0", "before": null, "after": [3, 0, 97, 17, "1997-11-01"]}
+{"lsn": 353, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "1", "before": null, "after": [3, 0, 98, 36, "1997-12-04"]}
+{"lsn": 354, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "2", "before": null, "after": [3, 0, 99, 50, "1994-08-09"]}
+{"lsn": 355, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "3", "before": null, "after": [3, 0, 100, 49, "1992-05-05"]}
+{"lsn": 356, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "4", "before": null, "after": [3, 0, 101, 6, "1995-12-13"]}
+{"lsn": 357, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "5", "before": null, "after": [3, 0, 102, 2, "1995-10-24"]}
+{"lsn": 358, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "6", "before": null, "after": [3, 0, 103, 9, "1998-09-13"]}
+{"lsn": 359, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "7", "before": null, "after": [3, 0, 104, 32, "1998-04-17"]}
+{"lsn": 360, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "8", "before": null, "after": [3, 0, 105, 2, "1995-01-14"]}
+{"lsn": 361, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "9", "before": null, "after": [3, 0, 106, 39, "1992-04-22"]}
+{"lsn": 362, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "10", "before": null, "after": [3, 0, 107, 3, "1995-02-10"]}
+{"lsn": 363, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "11", "before": null, "after": [3, 0, 108, 40, "1992-06-25"]}
+{"lsn": 364, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "12", "before": null, "after": [3, 0, 109, 3, "1992-02-27"]}
+{"lsn": 365, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "13", "before": null, "after": [3, 0, 110, 3, "1996-05-12"]}
+{"lsn": 366, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "14", "before": null, "after": [3, 0, 111, 20, "1992-09-16"]}
+{"lsn": 367, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "15", "before": null, "after": [3, 0, 112, 40, "1994-06-28"]}
+{"lsn": 368, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "16", "before": null, "after": [3, 0, 113, 50, "1993-11-12"]}
+{"lsn": 369, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "17", "before": null, "after": [3, 0, 114, 34, "1993-06-20"]}
+{"lsn": 370, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "18", "before": null, "after": [3, 0, 115, 15, "1993-11-25"]}
+{"lsn": 371, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "19", "before": null, "after": [3, 0, 116, 45, "1993-05-10"]}
+{"lsn": 372, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "20", "before": null, "after": [3, 0, 117, 35, "1994-12-10"]}
+{"lsn": 373, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "21", "before": null, "after": [3, 0, 118, 38, "1992-11-16"]}
+{"lsn": 374, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "22", "before": null, "after": [3, 0, 119, 17, "1998-11-26"]}
+{"lsn": 375, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "23", "before": null, "after": [3, 0, 120, 15, "1993-04-28"]}
+{"lsn": 376, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "24", "before": null, "after": [3, 0, 121, 11, "1992-05-13"]}
+{"lsn": 377, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "25", "before": null, "after": [3, 0, 122, 13, "1993-03-27"]}
+{"lsn": 378, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "26", "before": null, "after": [3, 0, 123, 36, "1998-10-03"]}
+{"lsn": 379, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "27", "before": null, "after": [3, 0, 124, 21, "1995-12-07"]}
+{"lsn": 380, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "28", "before": null, "after": [3, 0, 125, 11, "1992-08-07"]}
+{"lsn": 381, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "29", "before": null, "after": [3, 0, 126, 26, "1998-02-23"]}
+{"lsn": 382, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "30", "before": null, "after": [3, 0, 127, 20, "1998-04-24"]}
+{"lsn": 383, "type": "update", "tx": 3, "seg": "orders.row", "page": 3, "slot": "31", "before": null, "after": [3, 0, 128, 41, "1994-09-26"]}
+{"lsn": 384, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "0", "before": null, "after": [3, 0, 129, 42, "1995-06-03"]}
+{"lsn": 385, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "1", "before": null, "after": [3, 0, 130, 5, "1992-04-04"]}
+{"lsn": 386, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "2", "before": null, "after": [3, 0, 131, 34, "1995-12-27"]}
+{"lsn": 387, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "3", "before": null, "after": [3, 0, 132, 36, "1995-01-20"]}
+{"lsn": 388, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "4", "before": null, "after": [3, 0, 133, 11, "1995-07-18"]}
+{"lsn": 389, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "5", "before": null, "after": [3, 0, 134, 8, "1993-01-08"]}
+{"lsn": 390, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "6", "before": null, "after": [3, 0, 135, 20, "1993-09-20"]}
+{"lsn": 391, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "7", "before": null, "after": [3, 0, 136, 19, "1994-05-12"]}
+{"lsn": 392, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "8", "before": null, "after": [3, 0, 137, 18, "1994-01-01"]}
+{"lsn": 393, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "9", "before": null, "after": [3, 0, 138, 1, "1997-08-02"]}
+{"lsn": 394, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "10", "before": null, "after": [3, 0, 139, 14, "1992-06-15"]}
+{"lsn": 395, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "11", "before": null, "after": [3, 0, 140, 43, "1994-02-08"]}
+{"lsn": 396, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "12", "before": null, "after": [3, 0, 141, 44, "1998-02-07"]}
+{"lsn": 397, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "13", "before": null, "after": [3, 0, 142, 2, "1993-11-05"]}
+{"lsn": 398, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "14", "before": null, "after": [3, 0, 143, 40, "1996-11-22"]}
+{"lsn": 399, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "15", "before": null, "after": [3, 0, 144, 2, "1995-12-01"]}
+{"lsn": 400, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "16", "before": null, "after": [3, 0, 145, 36, "1993-08-06"]}
+{"lsn": 401, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "17", "before": null, "after": [3, 0, 146, 35, "1992-04-05"]}
+{"lsn": 402, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "18", "before": null, "after": [3, 0, 147, 5, "1992-03-11"]}
+{"lsn": 403, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "19", "before": null, "after": [3, 0, 148, 37, "1992-09-18"]}
+{"lsn": 404, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "20", "before": null, "after": [3, 0, 149, 17, "1993-07-01"]}
+{"lsn": 405, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "21", "before": null, "after": [3, 0, 150, 35, "1994-06-09"]}
+{"lsn": 406, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "22", "before": null, "after": [3, 0, 151, 35, "1995-07-17"]}
+{"lsn": 407, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "23", "before": null, "after": [3, 0, 152, 34, "1996-08-09"]}
+{"lsn": 408, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "24", "before": null, "after": [3, 0, 153, 6, "1993-08-19"]}
+{"lsn": 409, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "25", "before": null, "after": [3, 0, 154, 26, "1993-10-07"]}
+{"lsn": 410, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "26", "before": null, "after": [3, 0, 155, 34, "1992-09-02"]}
+{"lsn": 411, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "27", "before": null, "after": [3, 0, 156, 21, "1993-04-11"]}
+{"lsn": 412, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "28", "before": null, "after": [3, 0, 157, 26, "1992-07-24"]}
+{"lsn": 413, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "29", "before": null, "after": [3, 0, 158, 38, "1995-09-26"]}
+{"lsn": 414, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "30", "before": null, "after": [3, 0, 159, 5, "1998-12-02"]}
+{"lsn": 415, "type": "update", "tx": 3, "seg": "orders.row", "page": 4, "slot": "31", "before": null, "after": [3, 0, 160, 9, "1996-07-18"]}
+{"lsn": 416, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "0", "before": null, "after": [3, 0, 161, 25, "1996-05-19"]}
+{"lsn": 417, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "1", "before": null, "after": [3, 0, 162, 3, "1993-04-10"]}
+{"lsn": 418, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "2", "before": null, "after": [3, 0, 163, 46, "1995-05-17"]}
+{"lsn": 419, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "3", "before": null, "after": [3, 0, 164, 2, "1996-05-07"]}
+{"lsn": 420, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "4", "before": null, "after": [3, 0, 165, 35, "1996-12-18"]}
+{"lsn": 421, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "5", "before": null, "after": [3, 0, 166, 11, "1993-02-07"]}
+{"lsn": 422, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "6", "before": null, "after": [3, 0, 167, 31, "1993-01-22"]}
+{"lsn": 423, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "7", "before": null, "after": [3, 0, 168, 26, "1994-01-05"]}
+{"lsn": 424, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "8", "before": null, "after": [3, 0, 169, 7, "1998-01-23"]}
+{"lsn": 425, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "9", "before": null, "after": [3, 0, 170, 38, "1995-08-06"]}
+{"lsn": 426, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "10", "before": null, "after": [3, 0, 171, 14, "1996-08-26"]}
+{"lsn": 427, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "11", "before": null, "after": [3, 0, 172, 43, "1992-11-13"]}
+{"lsn": 428, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "12", "before": null, "after": [3, 0, 173, 15, "1992-03-11"]}
+{"lsn": 429, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "13", "before": null, "after": [3, 0, 174, 33, "1995-08-17"]}
+{"lsn": 430, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "14", "before": null, "after": [3, 0, 175, 43, "1994-07-27"]}
+{"lsn": 431, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "15", "before": null, "after": [3, 0, 176, 38, "1993-08-09"]}
+{"lsn": 432, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "16", "before": null, "after": [3, 0, 177, 26, "1994-07-26"]}
+{"lsn": 433, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "17", "before": null, "after": [3, 0, 178, 37, "1993-07-20"]}
+{"lsn": 434, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "18", "before": null, "after": [3, 0, 179, 7, "1993-11-28"]}
+{"lsn": 435, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "19", "before": null, "after": [3, 0, 180, 39, "1997-06-03"]}
+{"lsn": 436, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "20", "before": null, "after": [3, 0, 181, 2, "1995-10-16"]}
+{"lsn": 437, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "21", "before": null, "after": [3, 0, 182, 4, "1998-08-04"]}
+{"lsn": 438, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "22", "before": null, "after": [3, 0, 183, 41, "1997-04-15"]}
+{"lsn": 439, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "23", "before": null, "after": [3, 0, 184, 23, "1996-02-11"]}
+{"lsn": 440, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "24", "before": null, "after": [3, 0, 185, 44, "1992-05-27"]}
+{"lsn": 441, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "25", "before": null, "after": [3, 0, 186, 38, "1996-10-28"]}
+{"lsn": 442, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "26", "before": null, "after": [3, 0, 187, 22, "1993-10-06"]}
+{"lsn": 443, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "27", "before": null, "after": [3, 0, 188, 28, "1997-05-23"]}
+{"lsn": 444, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "28", "before": null, "after": [3, 0, 189, 29, "1997-04-16"]}
+{"lsn": 445, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "29", "before": null, "after": [3, 0, 190, 48, "1995-01-17"]}
+{"lsn": 446, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "30", "before": null, "after": [3, 0, 191, 17, "1992-05-09"]}
+{"lsn": 447, "type": "update", "tx": 3, "seg": "orders.row", "page": 5, "slot": "31", "before": null, "after": [3, 0, 192, 2, "1996-02-11"]}
+{"lsn": 448, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "0", "before": null, "after": [3, 0, 193, 41, "1996-11-06"]}
+{"lsn": 449, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "1", "before": null, "after": [3, 0, 194, 15, "1994-12-03"]}
+{"lsn": 450, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "2", "before": null, "after": [3, 0, 195, 11, "1995-06-13"]}
+{"lsn": 451, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "3", "before": null, "after": [3, 0, 196, 41, "1998-08-28"]}
+{"lsn": 452, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "4", "before": null, "after": [3, 0, 197, 44, "1995-11-22"]}
+{"lsn": 453, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "5", "before": null, "after": [3, 0, 198, 7, "1996-08-19"]}
+{"lsn": 454, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "6", "before": null, "after": [3, 0, 199, 6, "1997-01-02"]}
+{"lsn": 455, "type": "update", "tx": 3, "seg": "orders.row", "page": 6, "slot": "7", "before": null, "after": [3, 0, 200, 2, "1994-01-09"]}
+{"lsn": 456, "type": "commit", "tx": 3}
+{"lsn": 457, "type": "begin", "tx": 4}
+{"lsn": 458, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "0", "before": null, "after": [4, 0, 1, 80, 46, 4]}
+{"lsn": 459, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "1", "before": null, "after": [4, 0, 2, 159, 184, 3]}
+{"lsn": 460, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "2", "before": null, "after": [4, 0, 3, 5, 117, 3]}
+{"lsn": 461, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "3", "before": null, "after": [4, 0, 4, 61, 58, 3]}
+{"lsn": 462, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "4", "before": null, "after": [4, 0, 5, 189, 183, 1]}
+{"lsn": 463, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "5", "before": null, "after": [4, 0, 6, 6, 113, 2]}
+{"lsn": 464, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "6", "before": null, "after": [4, 0, 7, 101, 40, 2]}
+{"lsn": 465, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "7", "before": null, "after": [4, 0, 8, 60, 21, 4]}
+{"lsn": 466, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "8", "before": null, "after": [4, 0, 9, 11, 45, 3]}
+{"lsn": 467, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "9", "before": null, "after": [4, 0, 10, 2, 117, 2]}
+{"lsn": 468, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "10", "before": null, "after": [4, 0, 11, 10, 109, 2]}
+{"lsn": 469, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "11", "before": null, "after": [4, 0, 12, 66, 173, 4]}
+{"lsn": 470, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "12", "before": null, "after": [4, 0, 13, 49, 11, 4]}
+{"lsn": 471, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "13", "before": null, "after": [4, 0, 14, 106, 103, 4]}
+{"lsn": 472, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "14", "before": null, "after": [4, 0, 15, 70, 114, 3]}
+{"lsn": 473, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "15", "before": null, "after": [4, 0, 16, 145, 7, 1]}
+{"lsn": 474, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "16", "before": null, "after": [4, 0, 17, 121, 188, 4]}
+{"lsn": 475, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "17", "before": null, "after": [4, 0, 18, 42, 111, 2]}
+{"lsn": 476, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "18", "before": null, "after": [4, 0, 19, 140, 131, 2]}
+{"lsn": 477, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "19", "before": null, "after": [4, 0, 20, 69, 106, 4]}
+{"lsn": 478, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "20", "before": null, "after": [4, 0, 21, 74, 89, 4]}
+{"lsn": 479, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "21", "before": null, "after": [4, 0, 22, 102, 142, 4]}
+{"lsn": 480, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "22", "before": null, "after": [4, 0, 23, 74, 62, 3]}
+{"lsn": 481, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "23", "before": null, "after": [4, 0, 24, 139, 140, 2]}
+{"lsn": 482, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "24", "before": null, "after": [4, 0, 25, 68, 6, 1]}
+{"lsn": 483, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "25", "before": null, "after": [4, 0, 26, 68, 182, 4]}
+{"lsn": 484, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "26", "before": null, "after": [4, 0, 27, 42, 68, 3]}
+{"lsn": 485, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "27", "before": null, "after": [4, 0, 28, 126, 5, 2]}
+{"lsn": 486, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "28", "before": null, "after": [4, 0, 29, 124, 29, 2]}
+{"lsn": 487, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "29", "before": null, "after": [4, 0, 30, 39, 29, 4]}
+{"lsn": 488, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "30", "before": null, "after": [4, 0, 31, 15, 45, 1]}
+{"lsn": 489, "type": "update", "tx": 4, "seg": "order_items.row", "page": 0, "slot": "31", "before": null, "after": [4, 0, 32, 25, 120, 4]}
+{"lsn": 490, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "0", "before": null, "after": [4, 0, 33, 7, 15, 3]}
+{"lsn": 491, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "1", "before": null, "after": [4, 0, 34, 14, 136, 4]}
+{"lsn": 492, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "2", "before": null, "after": [4, 0, 35, 190, 165, 2]}
+{"lsn": 493, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "3", "before": null, "after": [4, 0, 36, 92, 153, 4]}
+{"lsn": 494, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "4", "before": null, "after": [4, 0, 37, 29, 87, 3]}
+{"lsn": 495, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "5", "before": null, "after": [4, 0, 38, 98, 168, 4]}
+{"lsn": 496, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "6", "before": null, "after": [4, 0, 39, 75, 22, 2]}
+{"lsn": 497, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "7", "before": null, "after": [4, 0, 40, 186, 113, 3]}
+{"lsn": 498, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "8", "before": null, "after": [4, 0, 41, 110, 111, 4]}
+{"lsn": 499, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "9", "before": null, "after": [4, 0, 42, 151, 69, 2]}
+{"lsn": 500, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "10", "before": null, "after": [4, 0, 43, 39, 14, 3]}
+{"lsn": 501, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "11", "before": null, "after": [4, 0, 44, 91, 97, 1]}
+{"lsn": 502, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "12", "before": null, "after": [4, 0, 45, 162, 152, 3]}
+{"lsn": 503, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "13", "before": null, "after": [4, 0, 46, 148, 46, 2]}
+{"lsn": 504, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "14", "before": null, "after": [4, 0, 47, 196, 185, 1]}
+{"lsn": 505, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "15", "before": null, "after": [4, 0, 48, 137, 53, 4]}
+{"lsn": 506, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "16", "before": null, "after": [4, 0, 49, 181, 60, 3]}
+{"lsn": 507, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "17", "before": null, "after": [4, 0, 50, 158, 136, 2]}
+{"lsn": 508, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "18", "before": null, "after": [4, 0, 51, 198, 53, 3]}
+{"lsn": 509, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "19", "before": null, "after": [4, 0, 52, 44, 192, 2]}
+{"lsn": 510, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "20", "before": null, "after": [4, 0, 53, 166, 103, 4]}
+{"lsn": 511, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "21", "before": null, "after": [4, 0, 54, 126, 90, 1]}
+{"lsn": 512, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "22", "before": null, "after": [4, 0, 55, 137, 20, 1]}
+{"lsn": 513, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "23", "before": null, "after": [4, 0, 56, 95, 64, 2]}
+{"lsn": 514, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "24", "before": null, "after": [4, 0, 57, 55, 102, 4]}
+{"lsn": 515, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "25", "before": null, "after": [4, 0, 58, 131, 151, 3]}
+{"lsn": 516, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "26", "before": null, "after": [4, 0, 59, 110, 153, 3]}
+{"lsn": 517, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "27", "before": null, "after": [4, 0, 60, 124, 88, 1]}
+{"lsn": 518, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "28", "before": null, "after": [4, 0, 61, 152, 157, 1]}
+{"lsn": 519, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "29", "before": null, "after": [4, 0, 62, 199, 36, 4]}
+{"lsn": 520, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "30", "before": null, "after": [4, 0, 63, 46, 24, 1]}
+{"lsn": 521, "type": "update", "tx": 4, "seg": "order_items.row", "page": 1, "slot": "31", "before": null, "after": [4, 0, 64, 17, 7, 2]}
+{"lsn": 522, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "0", "before": null, "after": [4, 0, 65, 72, 50, 4]}
+{"lsn": 523, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "1", "before": null, "after": [4, 0, 66, 103, 183, 3]}
+{"lsn": 524, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "2", "before": null, "after": [4, 0, 67, 179, 175, 3]}
+{"lsn": 525, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "3", "before": null, "after": [4, 0, 68, 143, 99, 1]}
+{"lsn": 526, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "4", "before": null, "after": [4, 0, 69, 182, 102, 4]}
+{"lsn": 527, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "5", "before": null, "after": [4, 0, 70, 62, 19, 3]}
+{"lsn": 528, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "6", "before": null, "after": [4, 0, 71, 35, 176, 1]}
+{"lsn": 529, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "7", "before": null, "after": [4, 0, 72, 162, 181, 4]}
+{"lsn": 530, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "8", "before": null, "after": [4, 0, 73, 164, 15, 3]}
+{"lsn": 531, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "9", "before": null, "after": [4, 0, 74, 89, 198, 1]}
+{"lsn": 532, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "10", "before": null, "after": [4, 0, 75, 178, 159, 4]}
+{"lsn": 533, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "11", "before": null, "after": [4, 0, 76, 82, 150, 1]}
+{"lsn": 534, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "12", "before": null, "after": [4, 0, 77, 196, 137, 3]}
+{"lsn": 535, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "13", "before": null, "after": [4, 0, 78, 187, 101, 1]}
+{"lsn": 536, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "14", "before": null, "after": [4, 0, 79, 150, 175, 4]}
+{"lsn": 537, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "15", "before": null, "after": [4, 0, 80, 176, 177, 1]}
+{"lsn": 538, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "16", "before": null, "after": [4, 0, 81, 109, 104, 1]}
+{"lsn": 539, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "17", "before": null, "after": [4, 0, 82, 145, 5, 1]}
+{"lsn": 540, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "18", "before": null, "after": [4, 0, 83, 199, 143, 4]}
+{"lsn": 541, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "19", "before": null, "after": [4, 0, 84, 196, 90, 2]}
+{"lsn": 542, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "20", "before": null, "after": [4, 0, 85, 104, 189, 1]}
+{"lsn": 543, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "21", "before": null, "after": [4, 0, 86, 37, 74, 4]}
+{"lsn": 544, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "22", "before": null, "after": [4, 0, 87, 166, 43, 4]}
+{"lsn": 545, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "23", "before": null, "after": [4, 0, 88, 186, 76, 3]}
+{"lsn": 546, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "24", "before": null, "after": [4, 0, 89, 190, 174, 1]}
+{"lsn": 547, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "25", "before": null, "after": [4, 0, 90, 200, 101, 4]}
+{"lsn": 548, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "26", "before": null, "after": [4, 0, 91, 38, 83, 2]}
+{"lsn": 549, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "27", "before": null, "after": [4, 0, 92, 117, 101, 2]}
+{"lsn": 550, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "28", "before": null, "after": [4, 0, 93, 129, 165, 1]}
+{"lsn": 551, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "29", "before": null, "after": [4, 0, 94, 155, 151, 4]}
+{"lsn": 552, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "30", "before": null, "after": [4, 0, 95, 67, 101, 4]}
+{"lsn": 553, "type": "update", "tx": 4, "seg": "order_items.row", "page": 2, "slot": "31", "before": null, "after": [4, 0, 96, 187, 9, 3]}
+{"lsn": 554, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "0", "before": null, "after": [4, 0, 97, 41, 163, 3]}
+{"lsn": 555, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "1", "before": null, "after": [4, 0, 98, 100, 71, 1]}
+{"lsn": 556, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "2", "before": null, "after": [4, 0, 99, 66, 3, 1]}
+{"lsn": 557, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "3", "before": null, "after": [4, 0, 100, 172, 28, 4]}
+{"lsn": 558, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "4", "before": null, "after": [4, 0, 101, 39, 120, 2]}
+{"lsn": 559, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "5", "before": null, "after": [4, 0, 102, 61, 11, 2]}
+{"lsn": 560, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "6", "before": null, "after": [4, 0, 103, 21, 28, 1]}
+{"lsn": 561, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "7", "before": null, "after": [4, 0, 104, 187, 10, 1]}
+{"lsn": 562, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "8", "before": null, "after": [4, 0, 105, 12, 65, 4]}
+{"lsn": 563, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "9", "before": null, "after": [4, 0, 106, 38, 89, 1]}
+{"lsn": 564, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "10", "before": null, "after": [4, 0, 107, 13, 100, 2]}
+{"lsn": 565, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "11", "before": null, "after": [4, 0, 108, 41, 138, 4]}
+{"lsn": 566, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "12", "before": null, "after": [4, 0, 109, 44, 91, 4]}
+{"lsn": 567, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "13", "before": null, "after": [4, 0, 110, 132, 145, 2]}
+{"lsn": 568, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "14", "before": null, "after": [4, 0, 111, 84, 136, 1]}
+{"lsn": 569, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "15", "before": null, "after": [4, 0, 112, 162, 193, 1]}
+{"lsn": 570, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "16", "before": null, "after": [4, 0, 113, 4, 148, 3]}
+{"lsn": 571, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "17", "before": null, "after": [4, 0, 114, 26, 116, 1]}
+{"lsn": 572, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "18", "before": null, "after": [4, 0, 115, 1, 170, 1]}
+{"lsn": 573, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "19", "before": null, "after": [4, 0, 116, 190, 72, 3]}
+{"lsn": 574, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "20", "before": null, "after": [4, 0, 117, 152, 160, 3]}
+{"lsn": 575, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "21", "before": null, "after": [4, 0, 118, 118, 99, 1]}
+{"lsn": 576, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "22", "before": null, "after": [4, 0, 119, 166, 58, 3]}
+{"lsn": 577, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "23", "before": null, "after": [4, 0, 120, 165, 171, 2]}
+{"lsn": 578, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "24", "before": null, "after": [4, 0, 121, 131, 129, 1]}
+{"lsn": 579, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "25", "before": null, "after": [4, 0, 122, 94, 182, 4]}
+{"lsn": 580, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "26", "before": null, "after": [4, 0, 123, 25, 111, 2]}
+{"lsn": 581, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "27", "before": null, "after": [4, 0, 124, 71, 30, 3]}
+{"lsn": 582, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "28", "before": null, "after": [4, 0, 125, 65, 195, 2]}
+{"lsn": 583, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "29", "before": null, "after": [4, 0, 126, 85, 159, 2]}
+{"lsn": 584, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "30", "before": null, "after": [4, 0, 127, 143, 58, 1]}
+{"lsn": 585, "type": "update", "tx": 4, "seg": "order_items.row", "page": 3, "slot": "31", "before": null, "after": [4, 0, 128, 59, 182, 4]}
+{"lsn": 586, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "0", "before": null, "after": [4, 0, 129, 92, 165, 2]}
+{"lsn": 587, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "1", "before": null, "after": [4, 0, 130, 105, 172, 3]}
+{"lsn": 588, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "2", "before": null, "after": [4, 0, 131, 110, 160, 4]}
+{"lsn": 589, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "3", "before": null, "after": [4, 0, 132, 29, 65, 1]}
+{"lsn": 590, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "4", "before": null, "after": [4, 0, 133, 136, 76, 3]}
+{"lsn": 591, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "5", "before": null, "after": [4, 0, 134, 51, 54, 2]}
+{"lsn": 592, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "6", "before": null, "after": [4, 0, 135, 189, 62, 4]}
+{"lsn": 593, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "7", "before": null, "after": [4, 0, 136, 89, 66, 1]}
+{"lsn": 594, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "8", "before": null, "after": [4, 0, 137, 126, 198, 2]}
+{"lsn": 595, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "9", "before": null, "after": [4, 0, 138, 110, 196, 4]}
+{"lsn": 596, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "10", "before": null, "after": [4, 0, 139, 24, 133, 3]}
+{"lsn": 597, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "11", "before": null, "after": [4, 0, 140, 26, 57, 1]}
+{"lsn": 598, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "12", "before": null, "after": [4, 0, 141, 110, 104, 2]}
+{"lsn": 599, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "13", "before": null, "after": [4, 0, 142, 30, 171, 4]}
+{"lsn": 600, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "14", "before": null, "after": [4, 0, 143, 133, 171, 2]}
+{"lsn": 601, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "15", "before": null, "after": [4, 0, 144, 42, 56, 3]}
+{"lsn": 602, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "16", "before": null, "after": [4, 0, 145, 94, 181, 3]}
+{"lsn": 603, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "17", "before": null, "after": [4, 0, 146, 89, 192, 3]}
+{"lsn": 604, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "18", "before": null, "after": [4, 0, 147, 146, 194, 2]}
+{"lsn": 605, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "19", "before": null, "after": [4, 0, 148, 8, 57, 3]}
+{"lsn": 606, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "20", "before": null, "after": [4, 0, 149, 124, 200, 1]}
+{"lsn": 607, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "21", "before": null, "after": [4, 0, 150, 88, 5, 2]}
+{"lsn": 608, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "22", "before": null, "after": [4, 0, 151, 179, 52, 3]}
+{"lsn": 609, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "23", "before": null, "after": [4, 0, 152, 165, 59, 1]}
+{"lsn": 610, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "24", "before": null, "after": [4, 0, 153, 110, 177, 3]}
+{"lsn": 611, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "25", "before": null, "after": [4, 0, 154, 177, 95, 2]}
+{"lsn": 612, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "26", "before": null, "after": [4, 0, 155, 28, 2, 4]}
+{"lsn": 613, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "27", "before": null, "after": [4, 0, 156, 87, 147, 3]}
+{"lsn": 614, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "28", "before": null, "after": [4, 0, 157, 176, 106, 3]}
+{"lsn": 615, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "29", "before": null, "after": [4, 0, 158, 151, 177, 3]}
+{"lsn": 616, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "30", "before": null, "after": [4, 0, 159, 104, 194, 3]}
+{"lsn": 617, "type": "update", "tx": 4, "seg": "order_items.row", "page": 4, "slot": "31", "before": null, "after": [4, 0, 160, 198, 91, 1]}
+{"lsn": 618, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "0", "before": null, "after": [4, 0, 161, 112, 58, 4]}
+{"lsn": 619, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "1", "before": null, "after": [4, 0, 162, 89, 198, 3]}
+{"lsn": 620, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "2", "before": null, "after": [4, 0, 163, 184, 8, 1]}
+{"lsn": 621, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "3", "before": null, "after": [4, 0, 164, 153, 136, 1]}
+{"lsn": 622, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "4", "before": null, "after": [4, 0, 165, 44, 160, 2]}
+{"lsn": 623, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "5", "before": null, "after": [4, 0, 166, 198, 138, 4]}
+{"lsn": 624, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "6", "before": null, "after": [4, 0, 167, 76, 109, 4]}
+{"lsn": 625, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "7", "before": null, "after": [4, 0, 168, 160, 2, 1]}
+{"lsn": 626, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "8", "before": null, "after": [4, 0, 169, 102, 40, 2]}
+{"lsn": 627, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "9", "before": null, "after": [4, 0, 170, 122, 172, 4]}
+{"lsn": 628, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "10", "before": null, "after": [4, 0, 171, 127, 26, 4]}
+{"lsn": 629, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "11", "before": null, "after": [4, 0, 172, 166, 43, 4]}
+{"lsn": 630, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "12", "before": null, "after": [4, 0, 173, 56, 168, 3]}
+{"lsn": 631, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "13", "before": null, "after": [4, 0, 174, 143, 200, 1]}
+{"lsn": 632, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "14", "before": null, "after": [4, 0, 175, 77, 76, 2]}
+{"lsn": 633, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "15", "before": null, "after": [4, 0, 176, 65, 166, 3]}
+{"lsn": 634, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "16", "before": null, "after": [4, 0, 177, 122, 35, 4]}
+{"lsn": 635, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "17", "before": null, "after": [4, 0, 178, 86, 134, 3]}
+{"lsn": 636, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "18", "before": null, "after": [4, 0, 179, 54, 72, 1]}
+{"lsn": 637, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "19", "before": null, "after": [4, 0, 180, 80, 129, 3]}
+{"lsn": 638, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "20", "before": null, "after": [4, 0, 181, 128, 77, 3]}
+{"lsn": 639, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "21", "before": null, "after": [4, 0, 182, 41, 75, 3]}
+{"lsn": 640, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "22", "before": null, "after": [4, 0, 183, 86, 39, 3]}
+{"lsn": 641, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "23", "before": null, "after": [4, 0, 184, 100, 173, 4]}
+{"lsn": 642, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "24", "before": null, "after": [4, 0, 185, 169, 127, 2]}
+{"lsn": 643, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "25", "before": null, "after": [4, 0, 186, 99, 11, 1]}
+{"lsn": 644, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "26", "before": null, "after": [4, 0, 187, 150, 53, 3]}
+{"lsn": 645, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "27", "before": null, "after": [4, 0, 188, 14, 134, 3]}
+{"lsn": 646, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "28", "before": null, "after": [4, 0, 189, 11, 107, 1]}
+{"lsn": 647, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "29", "before": null, "after": [4, 0, 190, 159, 161, 3]}
+{"lsn": 648, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "30", "before": null, "after": [4, 0, 191, 34, 3, 3]}
+{"lsn": 649, "type": "update", "tx": 4, "seg": "order_items.row", "page": 5, "slot": "31", "before": null, "after": [4, 0, 192, 62, 160, 3]}
+{"lsn": 650, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "0", "before": null, "after": [4, 0, 193, 133, 112, 2]}
+{"lsn": 651, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "1", "before": null, "after": [4, 0, 194, 134, 22, 1]}
+{"lsn": 652, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "2", "before": null, "after": [4, 0, 195, 86, 5, 4]}
+{"lsn": 653, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "3", "before": null, "after": [4, 0, 196, 7, 44, 3]}
+{"lsn": 654, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "4", "before": null, "after": [4, 0, 197, 172, 158, 2]}
+{"lsn": 655, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "5", "before": null, "after": [4, 0, 198, 110, 75, 2]}
+{"lsn": 656, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "6", "before": null, "after": [4, 0, 199, 12, 10, 4]}
+{"lsn": 657, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "7", "before": null, "after": [4, 0, 200, 100, 139, 1]}
+{"lsn": 658, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "8", "before": null, "after": [4, 0, 201, 98, 74, 4]}
+{"lsn": 659, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "9", "before": null, "after": [4, 0, 202, 13, 59, 3]}
+{"lsn": 660, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "10", "before": null, "after": [4, 0, 203, 108, 151, 4]}
+{"lsn": 661, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "11", "before": null, "after": [4, 0, 204, 154, 53, 1]}
+{"lsn": 662, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "12", "before": null, "after": [4, 0, 205, 87, 163, 4]}
+{"lsn": 663, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "13", "before": null, "after": [4, 0, 206, 168, 46, 2]}
+{"lsn": 664, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "14", "before": null, "after": [4, 0, 207, 133, 125, 1]}
+{"lsn": 665, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "15", "before": null, "after": [4, 0, 208, 164, 108, 4]}
+{"lsn": 666, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "16", "before": null, "after": [4, 0, 209, 56, 66, 1]}
+{"lsn": 667, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "17", "before": null, "after": [4, 0, 210, 73, 9, 3]}
+{"lsn": 668, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "18", "before": null, "after": [4, 0, 211, 200, 22, 2]}
+{"lsn": 669, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "19", "before": null, "after": [4, 0, 212, 159, 65, 4]}
+{"lsn": 670, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "20", "before": null, "after": [4, 0, 213, 178, 112, 3]}
+{"lsn": 671, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "21", "before": null, "after": [4, 0, 214, 26, 77, 1]}
+{"lsn": 672, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "22", "before": null, "after": [4, 0, 215, 123, 45, 3]}
+{"lsn": 673, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "23", "before": null, "after": [4, 0, 216, 141, 54, 2]}
+{"lsn": 674, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "24", "before": null, "after": [4, 0, 217, 11, 173, 4]}
+{"lsn": 675, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "25", "before": null, "after": [4, 0, 218, 142, 3, 3]}
+{"lsn": 676, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "26", "before": null, "after": [4, 0, 219, 1, 187, 4]}
+{"lsn": 677, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "27", "before": null, "after": [4, 0, 220, 88, 25, 3]}
+{"lsn": 678, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "28", "before": null, "after": [4, 0, 221, 42, 154, 2]}
+{"lsn": 679, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "29", "before": null, "after": [4, 0, 222, 19, 45, 4]}
+{"lsn": 680, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "30", "before": null, "after": [4, 0, 223, 136, 146, 1]}
+{"lsn": 681, "type": "update", "tx": 4, "seg": "order_items.row", "page": 6, "slot": "31", "before": null, "after": [4, 0, 224, 57, 104, 1]}
+{"lsn": 682, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "0", "before": null, "after": [4, 0, 225, 172, 2, 4]}
+{"lsn": 683, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "1", "before": null, "after": [4, 0, 226, 196, 158, 2]}
+{"lsn": 684, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "2", "before": null, "after": [4, 0, 227, 14, 190, 4]}
+{"lsn": 685, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "3", "before": null, "after": [4, 0, 228, 168, 107, 2]}
+{"lsn": 686, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "4", "before": null, "after": [4, 0, 229, 41, 57, 1]}
+{"lsn": 687, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "5", "before": null, "after": [4, 0, 230, 157, 116, 3]}
+{"lsn": 688, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "6", "before": null, "after": [4, 0, 231, 171, 171, 3]}
+{"lsn": 689, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "7", "before": null, "after": [4, 0, 232, 50, 130, 3]}
+{"lsn": 690, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "8", "before": null, "after": [4, 0, 233, 100, 64, 3]}
+{"lsn": 691, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "9", "before": null, "after": [4, 0, 234, 159, 66, 2]}
+{"lsn": 692, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "10", "before": null, "after": [4, 0, 235, 183, 162, 3]}
+{"lsn": 693, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "11", "before": null, "after": [4, 0, 236, 93, 149, 3]}
+{"lsn": 694, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "12", "before": null, "after": [4, 0, 237, 129, 165, 2]}
+{"lsn": 695, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "13", "before": null, "after": [4, 0, 238, 198, 49, 1]}
+{"lsn": 696, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "14", "before": null, "after": [4, 0, 239, 27, 56, 3]}
+{"lsn": 697, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "15", "before": null, "after": [4, 0, 240, 44, 189, 3]}
+{"lsn": 698, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "16", "before": null, "after": [4, 0, 241, 57, 42, 1]}
+{"lsn": 699, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "17", "before": null, "after": [4, 0, 242, 156, 57, 4]}
+{"lsn": 700, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "18", "before": null, "after": [4, 0, 243, 68, 66, 2]}
+{"lsn": 701, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "19", "before": null, "after": [4, 0, 244, 163, 67, 4]}
+{"lsn": 702, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "20", "before": null, "after": [4, 0, 245, 11, 197, 1]}
+{"lsn": 703, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "21", "before": null, "after": [4, 0, 246, 40, 185, 4]}
+{"lsn": 704, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "22", "before": null, "after": [4, 0, 247, 112, 78, 3]}
+{"lsn": 705, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "23", "before": null, "after": [4, 0, 248, 104, 200, 3]}
+{"lsn": 706, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "24", "before": null, "after": [4, 0, 249, 159, 51, 3]}
+{"lsn": 707, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "25", "before": null, "after": [4, 0, 250, 72, 68, 4]}
+{"lsn": 708, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "26", "before": null, "after": [4, 0, 251, 159, 40, 3]}
+{"lsn": 709, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "27", "before": null, "after": [4, 0, 252, 37, 100, 1]}
+{"lsn": 710, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "28", "before": null, "after": [4, 0, 253, 19, 67, 1]}
+{"lsn": 711, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "29", "before": null, "after": [4, 0, 254, 199, 127, 2]}
+{"lsn": 712, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "30", "before": null, "after": [4, 0, 255, 117, 79, 1]}
+{"lsn": 713, "type": "update", "tx": 4, "seg": "order_items.row", "page": 7, "slot": "31", "before": null, "after": [4, 0, 256, 69, 87, 1]}
+{"lsn": 714, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "0", "before": null, "after": [4, 0, 257, 177, 174, 4]}
+{"lsn": 715, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "1", "before": null, "after": [4, 0, 258, 111, 111, 4]}
+{"lsn": 716, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "2", "before": null, "after": [4, 0, 259, 194, 94, 4]}
+{"lsn": 717, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "3", "before": null, "after": [4, 0, 260, 195, 50, 4]}
+{"lsn": 718, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "4", "before": null, "after": [4, 0, 261, 101, 75, 1]}
+{"lsn": 719, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "5", "before": null, "after": [4, 0, 262, 21, 187, 2]}
+{"lsn": 720, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "6", "before": null, "after": [4, 0, 263, 181, 87, 3]}
+{"lsn": 721, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "7", "before": null, "after": [4, 0, 264, 146, 110, 4]}
+{"lsn": 722, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "8", "before": null, "after": [4, 0, 265, 32, 97, 1]}
+{"lsn": 723, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "9", "before": null, "after": [4, 0, 266, 112, 156, 2]}
+{"lsn": 724, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "10", "before": null, "after": [4, 0, 267, 29, 59, 4]}
+{"lsn": 725, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "11", "before": null, "after": [4, 0, 268, 99, 45, 2]}
+{"lsn": 726, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "12", "before": null, "after": [4, 0, 269, 57, 159, 1]}
+{"lsn": 727, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "13", "before": null, "after": [4, 0, 270, 178, 89, 3]}
+{"lsn": 728, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "14", "before": null, "after": [4, 0, 271, 130, 113, 2]}
+{"lsn": 729, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "15", "before": null, "after": [4, 0, 272, 97, 162, 4]}
+{"lsn": 730, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "16", "before": null, "after": [4, 0, 273, 145, 48, 1]}
+{"lsn": 731, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "17", "before": null, "after": [4, 0, 274, 129, 51, 2]}
+{"lsn": 732, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "18", "before": null, "after": [4, 0, 275, 196, 34, 1]}
+{"lsn": 733, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "19", "before": null, "after": [4, 0, 276, 71, 143, 1]}
+{"lsn": 734, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "20", "before": null, "after": [4, 0, 277, 2, 96, 3]}
+{"lsn": 735, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "21", "before": null, "after": [4, 0, 278, 55, 14, 3]}
+{"lsn": 736, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "22", "before": null, "after": [4, 0, 279, 169, 174, 2]}
+{"lsn": 737, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "23", "before": null, "after": [4, 0, 280, 33, 18, 2]}
+{"lsn": 738, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "24", "before": null, "after": [4, 0, 281, 151, 108, 3]}
+{"lsn": 739, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "25", "before": null, "after": [4, 0, 282, 196, 34, 1]}
+{"lsn": 740, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "26", "before": null, "after": [4, 0, 283, 50, 196, 2]}
+{"lsn": 741, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "27", "before": null, "after": [4, 0, 284, 155, 107, 2]}
+{"lsn": 742, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "28", "before": null, "after": [4, 0, 285, 101, 139, 4]}
+{"lsn": 743, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "29", "before": null, "after": [4, 0, 286, 45, 155, 1]}
+{"lsn": 744, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "30", "before": null, "after": [4, 0, 287, 128, 63, 2]}
+{"lsn": 745, "type": "update", "tx": 4, "seg": "order_items.row", "page": 8, "slot": "31", "before": null, "after": [4, 0, 288, 19, 175, 2]}
+{"lsn": 746, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "0", "before": null, "after": [4, 0, 289, 63, 49, 2]}
+{"lsn": 747, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "1", "before": null, "after": [4, 0, 290, 141, 67, 1]}
+{"lsn": 748, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "2", "before": null, "after": [4, 0, 291, 198, 193, 3]}
+{"lsn": 749, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "3", "before": null, "after": [4, 0, 292, 21, 92, 3]}
+{"lsn": 750, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "4", "before": null, "after": [4, 0, 293, 46, 169, 4]}
+{"lsn": 751, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "5", "before": null, "after": [4, 0, 294, 111, 143, 2]}
+{"lsn": 752, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "6", "before": null, "after": [4, 0, 295, 33, 142, 1]}
+{"lsn": 753, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "7", "before": null, "after": [4, 0, 296, 112, 190, 4]}
+{"lsn": 754, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "8", "before": null, "after": [4, 0, 297, 95, 58, 4]}
+{"lsn": 755, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "9", "before": null, "after": [4, 0, 298, 173, 144, 4]}
+{"lsn": 756, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "10", "before": null, "after": [4, 0, 299, 86, 172, 2]}
+{"lsn": 757, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "11", "before": null, "after": [4, 0, 300, 14, 197, 1]}
+{"lsn": 758, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "12", "before": null, "after": [4, 0, 301, 95, 159, 4]}
+{"lsn": 759, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "13", "before": null, "after": [4, 0, 302, 42, 170, 4]}
+{"lsn": 760, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "14", "before": null, "after": [4, 0, 303, 147, 96, 3]}
+{"lsn": 761, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "15", "before": null, "after": [4, 0, 304, 40, 118, 2]}
+{"lsn": 762, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "16", "before": null, "after": [4, 0, 305, 140, 123, 3]}
+{"lsn": 763, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "17", "before": null, "after": [4, 0, 306, 154, 54, 2]}
+{"lsn": 764, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "18", "before": null, "after": [4, 0, 307, 156, 57, 3]}
+{"lsn": 765, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "19", "before": null, "after": [4, 0, 308, 28, 171, 1]}
+{"lsn": 766, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "20", "before": null, "after": [4, 0, 309, 168, 59, 4]}
+{"lsn": 767, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "21", "before": null, "after": [4, 0, 310, 132, 55, 3]}
+{"lsn": 768, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "22", "before": null, "after": [4, 0, 311, 127, 184, 1]}
+{"lsn": 769, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "23", "before": null, "after": [4, 0, 312, 97, 53, 1]}
+{"lsn": 770, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "24", "before": null, "after": [4, 0, 313, 80, 192, 3]}
+{"lsn": 771, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "25", "before": null, "after": [4, 0, 314, 160, 54, 4]}
+{"lsn": 772, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "26", "before": null, "after": [4, 0, 315, 4, 195, 4]}
+{"lsn": 773, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "27", "before": null, "after": [4, 0, 316, 84, 108, 2]}
+{"lsn": 774, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "28", "before": null, "after": [4, 0, 317, 166, 27, 2]}
+{"lsn": 775, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "29", "before": null, "after": [4, 0, 318, 130, 14, 4]}
+{"lsn": 776, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "30", "before": null, "after": [4, 0, 319, 42, 5, 4]}
+{"lsn": 777, "type": "update", "tx": 4, "seg": "order_items.row", "page": 9, "slot": "31", "before": null, "after": [4, 0, 320, 125, 95, 4]}
+{"lsn": 778, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "0", "before": null, "after": [4, 0, 321, 8, 166, 4]}
+{"lsn": 779, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "1", "before": null, "after": [4, 0, 322, 100, 61, 1]}
+{"lsn": 780, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "2", "before": null, "after": [4, 0, 323, 144, 161, 1]}
+{"lsn": 781, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "3", "before": null, "after": [4, 0, 324, 168, 52, 3]}
+{"lsn": 782, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "4", "before": null, "after": [4, 0, 325, 10, 35, 4]}
+{"lsn": 783, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "5", "before": null, "after": [4, 0, 326, 180, 46, 4]}
+{"lsn": 784, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "6", "before": null, "after": [4, 0, 327, 38, 37, 3]}
+{"lsn": 785, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "7", "before": null, "after": [4, 0, 328, 130, 98, 1]}
+{"lsn": 786, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "8", "before": null, "after": [4, 0, 329, 132, 32, 1]}
+{"lsn": 787, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "9", "before": null, "after": [4, 0, 330, 179, 99, 4]}
+{"lsn": 788, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "10", "before": null, "after": [4, 0, 331, 94, 54, 1]}
+{"lsn": 789, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "11", "before": null, "after": [4, 0, 332, 136, 105, 2]}
+{"lsn": 790, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "12", "before": null, "after": [4, 0, 333, 124, 51, 2]}
+{"lsn": 791, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "13", "before": null, "after": [4, 0, 334, 61, 51, 3]}
+{"lsn": 792, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "14", "before": null, "after": [4, 0, 335, 165, 179, 3]}
+{"lsn": 793, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "15", "before": null, "after": [4, 0, 336, 123, 198, 2]}
+{"lsn": 794, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "16", "before": null, "after": [4, 0, 337, 195, 55, 3]}
+{"lsn": 795, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "17", "before": null, "after": [4, 0, 338, 32, 198, 1]}
+{"lsn": 796, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "18", "before": null, "after": [4, 0, 339, 195, 10, 3]}
+{"lsn": 797, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "19", "before": null, "after": [4, 0, 340, 23, 136, 2]}
+{"lsn": 798, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "20", "before": null, "after": [4, 0, 341, 117, 139, 1]}
+{"lsn": 799, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "21", "before": null, "after": [4, 0, 342, 105, 185, 2]}
+{"lsn": 800, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "22", "before": null, "after": [4, 0, 343, 140, 12, 2]}
+{"lsn": 801, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "23", "before": null, "after": [4, 0, 344, 82, 171, 3]}
+{"lsn": 802, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "24", "before": null, "after": [4, 0, 345, 116, 192, 2]}
+{"lsn": 803, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "25", "before": null, "after": [4, 0, 346, 103, 119, 1]}
+{"lsn": 804, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "26", "before": null, "after": [4, 0, 347, 101, 94, 1]}
+{"lsn": 805, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "27", "before": null, "after": [4, 0, 348, 73, 55, 3]}
+{"lsn": 806, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "28", "before": null, "after": [4, 0, 349, 96, 161, 1]}
+{"lsn": 807, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "29", "before": null, "after": [4, 0, 350, 25, 115, 4]}
+{"lsn": 808, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "30", "before": null, "after": [4, 0, 351, 79, 180, 2]}
+{"lsn": 809, "type": "update", "tx": 4, "seg": "order_items.row", "page": 10, "slot": "31", "before": null, "after": [4, 0, 352, 77, 189, 2]}
+{"lsn": 810, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "0", "before": null, "after": [4, 0, 353, 191, 85, 3]}
+{"lsn": 811, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "1", "before": null, "after": [4, 0, 354, 55, 11, 1]}
+{"lsn": 812, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "2", "before": null, "after": [4, 0, 355, 5, 182, 2]}
+{"lsn": 813, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "3", "before": null, "after": [4, 0, 356, 154, 119, 3]}
+{"lsn": 814, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "4", "before": null, "after": [4, 0, 357, 183, 10, 3]}
+{"lsn": 815, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "5", "before": null, "after": [4, 0, 358, 152, 135, 3]}
+{"lsn": 816, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "6", "before": null, "after": [4, 0, 359, 17, 184, 2]}
+{"lsn": 817, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "7", "before": null, "after": [4, 0, 360, 4, 34, 4]}
+{"lsn": 818, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "8", "before": null, "after": [4, 0, 361, 89, 70, 4]}
+{"lsn": 819, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "9", "before": null, "after": [4, 0, 362, 10, 99, 1]}
+{"lsn": 820, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "10", "before": null, "after": [4, 0, 363, 79, 178, 4]}
+{"lsn": 821, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "11", "before": null, "after": [4, 0, 364, 193, 64, 2]}
+{"lsn": 822, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "12", "before": null, "after": [4, 0, 365, 133, 150, 4]}
+{"lsn": 823, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "13", "before": null, "after": [4, 0, 366, 146, 68, 1]}
+{"lsn": 824, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "14", "before": null, "after": [4, 0, 367, 2, 39, 4]}
+{"lsn": 825, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "15", "before": null, "after": [4, 0, 368, 182, 196, 2]}
+{"lsn": 826, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "16", "before": null, "after": [4, 0, 369, 90, 20, 2]}
+{"lsn": 827, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "17", "before": null, "after": [4, 0, 370, 143, 165, 2]}
+{"lsn": 828, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "18", "before": null, "after": [4, 0, 371, 34, 103, 2]}
+{"lsn": 829, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "19", "before": null, "after": [4, 0, 372, 157, 178, 3]}
+{"lsn": 830, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "20", "before": null, "after": [4, 0, 373, 50, 34, 2]}
+{"lsn": 831, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "21", "before": null, "after": [4, 0, 374, 156, 177, 1]}
+{"lsn": 832, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "22", "before": null, "after": [4, 0, 375, 33, 199, 1]}
+{"lsn": 833, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "23", "before": null, "after": [4, 0, 376, 153, 72, 3]}
+{"lsn": 834, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "24", "before": null, "after": [4, 0, 377, 91, 2, 2]}
+{"lsn": 835, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "25", "before": null, "after": [4, 0, 378, 180, 3, 1]}
+{"lsn": 836, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "26", "before": null, "after": [4, 0, 379, 117, 184, 4]}
+{"lsn": 837, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "27", "before": null, "after": [4, 0, 380, 183, 102, 3]}
+{"lsn": 838, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "28", "before": null, "after": [4, 0, 381, 176, 35, 4]}
+{"lsn": 839, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "29", "before": null, "after": [4, 0, 382, 110, 194, 3]}
+{"lsn": 840, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "30", "before": null, "after": [4, 0, 383, 115, 90, 3]}
+{"lsn": 841, "type": "update", "tx": 4, "seg": "order_items.row", "page": 11, "slot": "31", "before": null, "after": [4, 0, 384, 122, 48, 3]}
+{"lsn": 842, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "0", "before": null, "after": [4, 0, 385, 3, 80, 2]}
+{"lsn": 843, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "1", "before": null, "after": [4, 0, 386, 178, 14, 4]}
+{"lsn": 844, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "2", "before": null, "after": [4, 0, 387, 16, 2, 1]}
+{"lsn": 845, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "3", "before": null, "after": [4, 0, 388, 153, 119, 1]}
+{"lsn": 846, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "4", "before": null, "after": [4, 0, 389, 164, 63, 2]}
+{"lsn": 847, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "5", "before": null, "after": [4, 0, 390, 183, 101, 4]}
+{"lsn": 848, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "6", "before": null, "after": [4, 0, 391, 57, 152, 3]}
+{"lsn": 849, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "7", "before": null, "after": [4, 0, 392, 47, 186, 2]}
+{"lsn": 850, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "8", "before": null, "after": [4, 0, 393, 42, 24, 3]}
+{"lsn": 851, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "9", "before": null, "after": [4, 0, 394, 89, 23, 1]}
+{"lsn": 852, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "10", "before": null, "after": [4, 0, 395, 143, 60, 2]}
+{"lsn": 853, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "11", "before": null, "after": [4, 0, 396, 85, 144, 4]}
+{"lsn": 854, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "12", "before": null, "after": [4, 0, 397, 199, 181, 1]}
+{"lsn": 855, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "13", "before": null, "after": [4, 0, 398, 111, 147, 3]}
+{"lsn": 856, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "14", "before": null, "after": [4, 0, 399, 43, 47, 1]}
+{"lsn": 857, "type": "update", "tx": 4, "seg": "order_items.row", "page": 12, "slot": "15", "before": null, "after": [4, 0, 400, 91, 48, 4]}
+{"lsn": 858, "type": "commit", "tx": 4}
+{"lsn": 859, "type": "checkpoint", "tx": 0, "active": [], "dirty": []}
+{"lsn": 860, "type": "begin", "tx": 5}
+{"lsn": 861, "type": "commit", "tx": 5}
+{"lsn": 862, "type": "begin", "tx": 6}
+{"lsn": 863, "type": "commit", "tx": 6}
+{"lsn": 864, "type": "begin", "tx": 7}
+{"lsn": 865, "type": "commit", "tx": 7}
+{"lsn": 866, "type": "begin", "tx": 8}
+{"lsn": 867, "type": "commit", "tx": 8}
+{"lsn": 868, "type": "begin", "tx": 9}
+{"lsn": 869, "type": "commit", "tx": 9}
+{"lsn": 870, "type": "begin", "tx": 10}
+{"lsn": 871, "type": "commit", "tx": 10}
+{"lsn": 872, "type": "begin", "tx": 11}
+{"lsn": 873, "type": "commit", "tx": 11}
+{"lsn": 874, "type": "begin", "tx": 12}
+{"lsn": 875, "type": "update", "tx": 12, "seg": "orders.row", "page": 6, "slot": "8", "before": null, "after": [12, 0, 9999, 1, "1998-12-30"]}
+{"lsn": 876, "type": "update", "tx": 12, "seg": "products.row", "page": 0, "slot": "0", "before": [2, 0, 1, "product1", "phones", 211.01, 40, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]], "after": [2, 12, 1, "product1", "phones", 211.01, 40, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]]}
+{"lsn": 877, "type": "update", "tx": 12, "seg": "products.row", "page": 6, "slot": "8", "before": null, "after": [12, 0, 1, "product1", "phones", 211.01, 39, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]]}
+{"lsn": 878, "type": "clr", "tx": 12, "seg": "products.row", "page": 6, "slot": "8", "after": null, "undone": 877}
+{"lsn": 879, "type": "clr", "tx": 12, "seg": "products.row", "page": 0, "slot": "0", "after": [2, 0, 1, "product1", "phones", 211.01, 40, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]], "undone": 876}
+{"lsn": 880, "type": "clr", "tx": 12, "seg": "orders.row", "page": 6, "slot": "8", "after": null, "undone": 875}
+{"lsn": 881, "type": "abort", "tx": 12}
+{"lsn": 882, "type": "begin", "tx": 13}
+{"lsn": 883, "type": "commit", "tx": 13}
+{"lsn": 884, "type": "begin", "tx": 14}
+{"lsn": 885, "type": "commit", "tx": 14}
+{"lsn": 886, "type": "begin", "tx": 15}
+{"lsn": 887, "type": "commit", "tx": 15}
+{"lsn": 888, "type": "checkpoint", "tx": 0, "active": [], "dirty": []}

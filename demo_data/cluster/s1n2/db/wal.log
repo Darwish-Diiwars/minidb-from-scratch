@@ -1,0 +1,39 @@
+{"lsn": 1, "type": "begin", "tx": 1}
+{"lsn": 2, "type": "update", "tx": 1, "seg": "products.row", "page": 0, "slot": "0", "before": null, "after": [1, 0, 1, "product1", "phones", 211.01, 40, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]]}
+{"lsn": 3, "type": "commit", "tx": 1}
+{"lsn": 4, "type": "begin", "tx": 2}
+{"lsn": 5, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "1", "before": null, "after": [2, 0, 2, "product2", "home", 256.32, 47, [0.1898, 0.2842, 0.9735, 0.4994, 0.9409, 0.3934, 0.8533, 0.4802]]}
+{"lsn": 6, "type": "commit", "tx": 2}
+{"lsn": 7, "type": "begin", "tx": 3}
+{"lsn": 8, "type": "update", "tx": 3, "seg": "products.row", "page": 0, "slot": "2", "before": null, "after": [3, 0, 3, "product3", "home", 210.09, 16, [0.3671, 0.8827, 0.7758, 0.7382, 0.0865, 0.6638, 0.1079, 0.1637]]}
+{"lsn": 9, "type": "commit", "tx": 3}
+{"lsn": 10, "type": "begin", "tx": 4}
+{"lsn": 11, "type": "update", "tx": 4, "seg": "products.row", "page": 0, "slot": "3", "before": null, "after": [4, 0, 8, "product8", "laptops", 431.2, 40, [0.7971, 0.8164, 0.2553, 0.8417, 0.6731, 0.0832, 0.0167, 0.0146]]}
+{"lsn": 12, "type": "commit", "tx": 4}
+{"lsn": 13, "type": "begin", "tx": 5}
+{"lsn": 14, "type": "update", "tx": 5, "seg": "products.row", "page": 0, "slot": "4", "before": null, "after": [5, 0, 9, "product9", "audio", 128.53, 12, [0.7973, 0.1846, 0.2903, 0.1675, 0.2552, 0.952, 0.6567, 0.6482]]}
+{"lsn": 15, "type": "commit", "tx": 5}
+{"lsn": 16, "type": "begin", "tx": 6}
+{"lsn": 17, "type": "update", "tx": 6, "seg": "products.row", "page": 0, "slot": "5", "before": null, "after": [6, 0, 10, "product10", "audio", 230.08, 25, [0.4965, 0.1142, 0.312, 0.3433, 0.7962, 0.2584, 0.2535, 0.7302]]}
+{"lsn": 18, "type": "commit", "tx": 6}
+{"lsn": 19, "type": "begin", "tx": 7}
+{"lsn": 20, "type": "update", "tx": 7, "seg": "products.row", "page": 0, "slot": "6", "before": null, "after": [7, 0, 11, "product11", "laptops", 482.95, 32, [0.817, 0.0208, 0.0179, 0.1465, 0.7188, 0.1602, 0.7046, 0.6782]]}
+{"lsn": 21, "type": "commit", "tx": 7}
+{"lsn": 22, "type": "begin", "tx": 8}
+{"lsn": 23, "type": "update", "tx": 8, "seg": "products.row", "page": 0, "slot": "7", "before": null, "after": [8, 0, 12, "product12", "laptops", 488.6, 45, [0.7978, 0.5166, 0.2232, 0.6485, 0.3949, 0.5758, 0.3212, 0.6309]]}
+{"lsn": 24, "type": "commit", "tx": 8}
+{"lsn": 25, "type": "begin", "tx": 9}
+{"lsn": 26, "type": "update", "tx": 9, "seg": "products.row", "page": 0, "slot": "8", "before": null, "after": [9, 0, 13, "product13", "phones", 370.04, 13, [0.9679, 0.8755, 0.3064, 0.8585, 0.3104, 0.9393, 0.7438, 0.4162]]}
+{"lsn": 27, "type": "commit", "tx": 9}
+{"lsn": 28, "type": "begin", "tx": 10}
+{"lsn": 29, "type": "update", "tx": 10, "seg": "products.row", "page": 0, "slot": "9", "before": null, "after": [10, 0, 18, "product18", "laptops", 87.44, 39, [0.213, 0.7591, 0.6002, 0.8411, 0.3681, 0.3403, 0.2912, 0.8674]]}
+{"lsn": 30, "type": "commit", "tx": 10}
+{"lsn": 31, "type": "begin", "tx": 11}
+{"lsn": 32, "type": "update", "tx": 11, "seg": "products.row", "page": 0, "slot": "10", "before": null, "after": [11, 0, 19, "product19", "home", 72.0, 40, [0.7703, 0.3207, 0.4066, 0.3802, 0.9912, 0.1473, 0.125, 0.1147]]}
+{"lsn": 33, "type": "commit", "tx": 11}
+{"lsn": 34, "type": "begin", "tx": 12}
+{"lsn": 35, "type": "update", "tx": 12, "seg": "products.row", "page": 0, "slot": "0", "before": [1, 0, 1, "product1", "phones", 211.01, 40, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]], "after": [1, 12, 1, "product1", "phones", 211.01, 40, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]]}
+{"lsn": 36, "type": "update", "tx": 12, "seg": "products.row", "page": 0, "slot": "11", "before": null, "after": [12, 0, 1, "product1", "phones", 211.01, 38, [0.9222, 0.1, 0.6294, 0.7236, 0.2964, 0.7431, 0.8956, 0.9733]]}
+{"lsn": 37, "type": "commit", "tx": 12}
+{"lsn": 38, "type": "begin", "tx": 13}
+{"lsn": 39, "type": "abort", "tx": 13}

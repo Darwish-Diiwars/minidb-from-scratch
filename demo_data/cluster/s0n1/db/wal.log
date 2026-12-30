@@ -1,0 +1,53 @@
+{"lsn": 1, "type": "begin", "tx": 1}
+{"lsn": 2, "type": "update", "tx": 1, "seg": "products.row", "page": 0, "slot": "0", "before": null, "after": [1, 0, 4, "product4", "home", 188.41, 6, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]]}
+{"lsn": 3, "type": "commit", "tx": 1}
+{"lsn": 4, "type": "begin", "tx": 2}
+{"lsn": 5, "type": "update", "tx": 2, "seg": "products.row", "page": 0, "slot": "1", "before": null, "after": [2, 0, 5, "product5", "phones", 386.41, 39, [0.9201, 0.5483, 0.4045, 0.3438, 0.8475, 0.3533, 0.9098, 0.6592]]}
+{"lsn": 6, "type": "commit", "tx": 2}
+{"lsn": 7, "type": "begin", "tx": 3}
+{"lsn": 8, "type": "update", "tx": 3, "seg": "products.row", "page": 0, "slot": "2", "before": null, "after": [3, 0, 6, "product6", "phones", 194.93, 37, [0.8091, 0.5187, 0.5614, 0.4261, 0.0561, 0.87, 0.57, 0.1998]]}
+{"lsn": 9, "type": "commit", "tx": 3}
+{"lsn": 10, "type": "begin", "tx": 4}
+{"lsn": 11, "type": "update", "tx": 4, "seg": "products.row", "page": 0, "slot": "3", "before": null, "after": [4, 0, 7, "product7", "home", 245.04, 27, [0.4144, 0.0016, 0.5401, 0.7864, 0.3311, 0.5999, 0.8046, 0.6354]]}
+{"lsn": 12, "type": "commit", "tx": 4}
+{"lsn": 13, "type": "begin", "tx": 5}
+{"lsn": 14, "type": "update", "tx": 5, "seg": "products.row", "page": 0, "slot": "4", "before": null, "after": [5, 0, 14, "product14", "audio", 69.54, 40, [0.8787, 0.0379, 0.8194, 0.9622, 0.5703, 0.1715, 0.8678, 0.9738]]}
+{"lsn": 15, "type": "commit", "tx": 5}
+{"lsn": 16, "type": "begin", "tx": 6}
+{"lsn": 17, "type": "update", "tx": 6, "seg": "products.row", "page": 0, "slot": "5", "before": null, "after": [6, 0, 15, "product15", "phones", 192.09, 27, [0.099, 0.5734, 0.8966, 0.5914, 0.4924, 0.938, 0.3901, 0.5041]]}
+{"lsn": 18, "type": "commit", "tx": 6}
+{"lsn": 19, "type": "begin", "tx": 7}
+{"lsn": 20, "type": "update", "tx": 7, "seg": "products.row", "page": 0, "slot": "6", "before": null, "after": [7, 0, 16, "product16", "phones", 166.05, 30, [0.8997, 0.0181, 0.2009, 0.3277, 0.987, 0.7827, 0.3391, 0.213]]}
+{"lsn": 21, "type": "commit", "tx": 7}
+{"lsn": 22, "type": "begin", "tx": 8}
+{"lsn": 23, "type": "update", "tx": 8, "seg": "products.row", "page": 0, "slot": "7", "before": null, "after": [8, 0, 17, "product17", "phones", 419.66, 40, [0.3438, 0.8824, 0.6871, 0.4845, 0.9855, 0.2346, 0.7255, 0.0847]]}
+{"lsn": 24, "type": "commit", "tx": 8}
+{"lsn": 25, "type": "begin", "tx": 9}
+{"lsn": 26, "type": "update", "tx": 9, "seg": "products.row", "page": 0, "slot": "8", "before": null, "after": [9, 0, 20, "product20", "home", 42.94, 40, [0.2237, 0.0817, 0.2667, 0.8908, 0.5644, 0.9251, 0.4578, 0.2772]]}
+{"lsn": 27, "type": "commit", "tx": 9}
+{"lsn": 28, "type": "begin", "tx": 10}
+{"lsn": 29, "type": "commit", "tx": 10}
+{"lsn": 30, "type": "begin", "tx": 11}
+{"lsn": 31, "type": "commit", "tx": 11}
+{"lsn": 32, "type": "begin", "tx": 12}
+{"lsn": 33, "type": "update", "tx": 12, "seg": "products.row", "page": 0, "slot": "0", "before": [1, 0, 4, "product4", "home", 188.41, 6, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]], "after": [1, 12, 4, "product4", "home", 188.41, 6, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]]}
+{"lsn": 34, "type": "update", "tx": 12, "seg": "products.row", "page": 0, "slot": "9", "before": null, "after": [12, 0, 4, "product4", "home", 188.41, 8, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]]}
+{"lsn": 35, "type": "commit", "tx": 12}
+{"lsn": 36, "type": "begin", "tx": 13}
+{"lsn": 37, "type": "commit", "tx": 13}
+{"lsn": 38, "type": "begin", "tx": 14}
+{"lsn": 39, "type": "commit", "tx": 14}
+{"lsn": 40, "type": "begin", "tx": 15}
+{"lsn": 41, "type": "update", "tx": 15, "seg": "products.row", "page": 0, "slot": "9", "before": [12, 0, 4, "product4", "home", 188.41, 8, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]], "after": [12, 15, 4, "product4", "home", 188.41, 8, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]]}
+{"lsn": 42, "type": "update", "tx": 15, "seg": "products.row", "page": 0, "slot": "10", "before": null, "after": [15, 0, 4, "product4", "home", 188.41, 1007, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]]}
+{"lsn": 43, "type": "clr", "tx": 15, "seg": "products.row", "page": 0, "slot": "10", "after": null, "undone": 42}
+{"lsn": 44, "type": "clr", "tx": 15, "seg": "products.row", "page": 0, "slot": "9", "after": [12, 0, 4, "product4", "home", 188.41, 8, [0.4693, 0.3085, 0.8483, 0.6148, 0.5782, 0.6472, 0.1686, 0.2269]], "undone": 41}
+{"lsn": 45, "type": "abort", "tx": 15}
+{"lsn": 46, "type": "begin", "tx": 16}
+{"lsn": 47, "type": "commit", "tx": 16}
+{"lsn": 48, "type": "begin", "tx": 17}
+{"lsn": 49, "type": "commit", "tx": 17}
+{"lsn": 50, "type": "begin", "tx": 18}
+{"lsn": 51, "type": "commit", "tx": 18}
+{"lsn": 52, "type": "begin", "tx": 19}
+{"lsn": 53, "type": "commit", "tx": 19}
